@@ -917,7 +917,7 @@ function sbUi(){var c=sbCfg(),ss=sbSess(),inArt=!!(window.claude&&claude.use),h=
   return h+'<p class="mute" style="margin-top:10px"><span id="syncst">'+syncLabel()+'</span></p></div>'}
  if(!ss){h+='<p class="mute">Sign in to keep your data the same on every device.</p><button class="pri" data-a="sbgoogle">Continue with Google</button><p class="mute" style="margin:14px 0 6px">Or use an email code</p>';
   if(sbs.step==='email')h+='<div class="row"><input type="email" id="sbem" placeholder="you@gmail.com" value="'+esc(sbs.email)+'" autocomplete="email" style="flex:1 1 60%"><button data-a="sbsend"'+(sbs.busy?' disabled':'')+'>Send code</button></div>';
-  else h+='<p class="mute">Code sent to '+esc(sbs.email)+'.</p><div class="row"><input type="text" inputmode="numeric" id="sbcode" placeholder="6 to 8 digit code" autocomplete="one-time-code" maxlength="10" style="flex:1 1 60%"><button class="pri" data-a="sbverify"'+(sbs.busy?' disabled':'')+'>Verify</button><button class="lnk" data-a="sbback">Change email</button></div>';
+  else h+='<p class="mute">Email sent to '+esc(sbs.email)+'. If it shows a code, type the code. If it shows a Sign in link, press and hold the link, tap Copy Link, and paste it here.</p><div class="row"><input type="text" id="sbcode" placeholder="Code or pasted link" autocomplete="one-time-code" autocapitalize="off" autocorrect="off" spellcheck="false" style="flex:1 1 60%"><button class="pri" data-a="sbverify"'+(sbs.busy?' disabled':'')+'>Verify</button><button class="lnk" data-a="sbback">Change email</button></div>';
   if(sbs.msg||window.__sbErr)h+='<p class="red" role="alert">'+esc(sbs.msg||window.__sbErr)+'</p>';
   return h+'<p class="mute" style="margin-top:12px"><button class="lnk" data-a="sboff">Disconnect Supabase</button></p></div>'}
  return h+'<p>Signed in'+(ss.em?' as <b>'+esc(ss.em)+'</b>':'')+'.</p><div class="row"><button data-a="sync" id="syncst">'+syncLabel()+'</button><button data-a="sbout">Sign out</button></div><p class="mute" style="margin-top:10px">Signing out keeps the data on this device. <button class="lnk" data-a="sboff">Disconnect Supabase</button></p></div>'}
@@ -930,8 +930,12 @@ document.addEventListener('click',async function(e){var b=e.target.closest('[dat
  if(a==='sbsend'){var em=g('sbem');if(!/^\S+@\S+\.\S+$/.test(em)){sbs.msg='Enter a valid email';render();return}sbs.email=em;sbs.busy=true;sbs.msg='';render();
    try{await sbAuth('otp',{email:em,create_user:true});sbs.step='code'}catch(x){sbs.msg=x.message}sbs.busy=false;render();return}
  if(a==='sbback'){sbs.step='email';sbs.msg='';render();return}
- if(a==='sbverify'){var cd=g('sbcode');if(!/^\d{4,10}$/.test(cd)){sbs.msg='Enter the code from the email';render();return}sbs.busy=true;sbs.msg='';render();
-   try{var j=await sbAuth('verify',{type:'email',email:sbs.email,token:cd});var ss=sbFromTok(j,null);ss.em=ss.em||sbs.email;sbSave(ss);sbs.step='email';sbs.email='';sbStart()}catch(x){sbs.msg=x.message}sbs.busy=false;render();return}
+ if(a==='sbverify'){var cd=g('sbcode'),body=null;
+   if(/^\d{4,10}$/.test(cd))body={type:'email',email:sbs.email,token:cd};
+   else if(/^https?:\/\//i.test(cd)){try{var uu=new URL(cd),th=uu.searchParams.get('token_hash')||uu.searchParams.get('token');if(th)body={type:'email',token_hash:th,_t:uu.searchParams.get('type')}}catch(x){}}
+   if(!body){sbs.msg='Type the code, or paste the whole Sign in link from the email';render();return}sbs.busy=true;sbs.msg='';render();
+   try{var j;try{j=await sbAuth('verify',{type:body.type,email:body.email,token:body.token,token_hash:body.token_hash})}catch(x1){if(body.token_hash&&body._t&&body._t!=='email')j=await sbAuth('verify',{type:body._t,token_hash:body.token_hash});else throw x1}
+    var ss=sbFromTok(j,null);ss.em=ss.em||sbs.email;sbSave(ss);sbs.step='email';sbs.email='';sbStart()}catch(x){sbs.msg=(x.message||'That did not work')+'. Links and codes work once. Send a new email and try again.'}sbs.busy=false;render();return}
  if(a==='sbout'){try{var c2=sbCfg(),s2=sbSess();if(s2)fetch(c2.url+'/auth/v1/logout',{method:'POST',headers:{apikey:c2.key,Authorization:'Bearer '+s2.at}}).catch(function(){})}catch(x){}sbSave(null);sbStop(false);toast('Signed out');render();return}
  }catch(x){toast(x.message||'Something went wrong')}});
 
