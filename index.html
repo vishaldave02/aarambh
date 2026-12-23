@@ -928,7 +928,7 @@ document.addEventListener('click',async function(e){var b=e.target.closest('[dat
  if(a==='sboff'){sbSave(null);localStorage.removeItem('aarambh_sbcfg');sbStop(false);toast('Supabase disconnected');if(window.claude&&claude.use)syncInit();render();return}
  if(a==='sbgoogle'){var c=sbCfg();location.href=c.url+'/auth/v1/authorize?provider=google&redirect_to='+encodeURIComponent(location.origin+location.pathname);return}
  if(a==='sbsend'){var em=g('sbem');if(!/^\S+@\S+\.\S+$/.test(em)){sbs.msg='Enter a valid email';render();return}sbs.email=em;sbs.busy=true;sbs.msg='';render();
-   try{await sbAuth('otp',{email:em,create_user:true});sbs.step='code'}catch(x){sbs.msg=x.message}sbs.busy=false;render();return}
+   try{await sbAuth('otp'+(/^https?:$/.test(location.protocol)?'?redirect_to='+encodeURIComponent(location.origin+location.pathname):''),{email:em,create_user:true});sbs.step='code'}catch(x){sbs.msg=x.message}sbs.busy=false;render();return}
  if(a==='sbback'){sbs.step='email';sbs.msg='';render();return}
  if(a==='sbverify'){var cd=g('sbcode'),body=null;
    if(/^\d{4,10}$/.test(cd))body={type:'email',email:sbs.email,token:cd};
