@@ -568,6 +568,13 @@ details.tuck.dash{border-top:1px dashed var(--line)}
 .atl{grid-template-columns:1fr 1fr!important;gap:10px;margin-top:14px}
 .atl .cell{border:0;border-radius:16px;padding:12px 14px}.atl .cell:nth-child(1){background:var(--t3);color:var(--t3i)}.atl .cell:nth-child(2){background:var(--t5);color:var(--t5i)}.atl .cell:nth-child(3){background:var(--t4);color:var(--t4i)}.atl .cell:nth-child(4){background:var(--t2);color:var(--t2i)}
 .atl .cell .big{font-size:34px;color:var(--fg)}.atl .cell .mute{color:inherit}
+
+/* audit fixes: selects never wider than the screen; small targets get invisible padding */
+select{max-width:100%;min-width:0;text-overflow:ellipsis}
+.row select{flex:1 1 110px}
+.row{min-width:0}
+[data-a="tog"],[data-a="smenu"],[data-a="evdel"],[data-a="delt"],[data-a="delg"],[data-a="msdel"],[data-a="mstog"],[data-a="xedit"],[data-a="xdel"],[data-a="hlog"],.back,.energy,.mood{position:relative}
+[data-a="tog"]::after,[data-a="smenu"]::after,[data-a="evdel"]::after,[data-a="delt"]::after,[data-a="delg"]::after,[data-a="msdel"]::after,[data-a="mstog"]::after,[data-a="xedit"]::after,[data-a="xdel"]::after,[data-a="hlog"]::after,.back::after,.energy::after,.mood::after{content:"";position:absolute;inset:-9px -7px}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
