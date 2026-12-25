@@ -575,6 +575,12 @@ select{max-width:100%;min-width:0;text-overflow:ellipsis}
 .row{min-width:0}
 [data-a="tog"],[data-a="smenu"],[data-a="evdel"],[data-a="delt"],[data-a="delg"],[data-a="msdel"],[data-a="mstog"],[data-a="xedit"],[data-a="xdel"],[data-a="hlog"],.back,.energy,.mood{position:relative}
 [data-a="tog"]::after,[data-a="smenu"]::after,[data-a="evdel"]::after,[data-a="delt"]::after,[data-a="delg"]::after,[data-a="msdel"]::after,[data-a="mstog"]::after,[data-a="xedit"]::after,[data-a="xdel"]::after,[data-a="hlog"]::after,.back::after,.energy::after,.mood::after{content:"";position:absolute;inset:-9px -7px}
+
+/* phone: no + button; add from the log bar on Today and Day */
+@media(max-width:700px){nav .qab{display:none!important}}
+
+@media(max-width:700px){nav .qab{display:none!important}nav a.nsr{order:4}nav a.ni:nth-of-type(4){order:5}nav a.nsr:nth-of-type(5){order:4}}
+@media(min-width:701px){nav a.nsr{display:none}}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -1521,7 +1527,7 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&!/INPUT|TEXTAREA
 var GROUPS=[['today','Today',[['today','Today'],['overview','Overview'],['plan','Planning'],['close','Close the day']]],['plan','Plan',[['daily','Day'],['week','Week'],['month','Month'],['sprint','12 Weeks'],['year','Year']]],['track','Track',[['habits','Habits'],['medsrf','MEDSRF'],['journal','Journal']]],['more','More',[['more','Menu'],['analytics','How it\u2019s going'],['search','Search'],['goals','Goals'],['year','My Year'],['finances','Money'],['print','Print'],['settings','Settings']]]],last={},qTab='task',qWhen='today';
 var IC={today:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',plan:'<path d="M4 6h16M4 12h16M4 18h10"/>',track:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',more:'<circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>'};
 function curGroup(){return GROUPS.filter(function(g){return g[2].some(function(x){return x[0]===view})})[0]||GROUPS[0]}
-function navLink(g){var cur=g===curGroup(),first=g[0]==='today'||g[0]==='more';
+function navLink(g){var cur=g===curGroup()&&!(view==='search'&&g[0]==='more'),first=g[0]==='today'||g[0]==='more';
  return '<a href="#'+(cur?view:(first?g[2][0][0]:(last[g[0]]||g[2][0][0])))+'" class="ni'+(cur?' on':'')+(g[0]==='today'?' ctr':'')+'"'+(cur?' aria-current="page"':'')+'><svg class="ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+IC[g[0]]+'</svg><span>'+g[1]+'</span></a>'}
 var smOpen=null;
 function curSp(today){var ws=weekStart(today),i,s;for(i=0;i<4;i++){s=getSp(i);if(ws>=s.start&&ws<=addDays(s.start,83))return{n:i,sp:s,wi:Math.floor((pd(ws)-pd(s.start))/6048e5)}}return null}
@@ -1704,7 +1710,7 @@ function a11yFix(){document.querySelectorAll('#app input,#app textarea,#app sele
 var inR=false,qR=false;
 function render(){if(inR){qR=true;return}inR=true;try{render0()}finally{inR=false}if(qR){qR=false;render()}}
 function render0(){
- document.getElementById('nav').innerHTML='<h1>Aarambh</h1><small>2027<br>Your life. Your direction.<br>Your system.</small><i class="ni-i"></i>'+navLink(GROUPS[0])+navLink(GROUPS[1])+'<button class="qab" data-a="qadd" aria-label="Quick add"><b>+</b><span>Quick add</span></button>'+navLink(GROUPS[2])+navLink(GROUPS[3]);
+ document.getElementById('nav').innerHTML='<h1>Aarambh</h1><small>2027<br>Your life. Your direction.<br>Your system.</small><i class="ni-i"></i>'+navLink(GROUPS[0])+navLink(GROUPS[1])+'<button class="qab" data-a="qadd" aria-label="Quick add"><b>+</b><span>Quick add</span></button>'+navLink(GROUPS[2])+navLink(GROUPS[3])+'<a href="#search" class="ni nsr'+(view==='search'?' on':'')+'" aria-label="Search"><svg class="ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search</span></a>';
  var cg=curGroup();last[cg[0]]=view;
  var sub=cg[0]==='more'?'':(cg[0]==='today'?(view==='today'||view==='close'?'':'<div class="pills noprint" style="margin-bottom:14px"><a class="pill" href="#today">‹ Today</a></div>'):cg[2].length>1?'<div class="seg noprint" id="seg"><i class="seg-i"></i>'+cg[2].map(function(x){return '<a class="seg-a'+(x[0]===view?' on':'')+'" href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+'</div>':'');
  var body=sub+zoomHtml()+'<div class="sbody">'+(cg[0]==='today'&&view!=='today'&&view!=='close'?SRCH:'')+((sync.state==='connecting'&&!sync.first&&!hasData())?skelHtml():(V[view]||V.today)())+'</div>';
