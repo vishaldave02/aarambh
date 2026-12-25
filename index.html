@@ -887,7 +887,7 @@ function applySnap(snap){
 function syncPull(){if(sync.coll&&sync.first)sync.coll.get().then(applySnap).catch(function(){setState('offline')})}
 
 /* Supabase account sync (Google or email code). Works beside the claude.ai store. */
-var SB_DEFAULT={google:false,url:'https://uywmgnrqjhynwwiduoqk.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InV5d21nbnJxamh5bnd3aWR1b3FrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc3Nzg1MzcsImV4cCI6MjExMzM1NDUzN30.YJTBLuF9s54dwKc2XYHfgaZSI-wzQGtoQ9ULgBLD1uQ'},sbs={step:'email',email:'',busy:false,msg:''},sbPoll=null,sbOn=false;
+var SB_DEFAULT={google:true,url:'https://uywmgnrqjhynwwiduoqk.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InV5d21nbnJxamh5bnd3aWR1b3FrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc3Nzg1MzcsImV4cCI6MjExMzM1NDUzN30.YJTBLuF9s54dwKc2XYHfgaZSI-wzQGtoQ9ULgBLD1uQ'},sbs={step:'email',email:'',busy:false,msg:''},sbPoll=null,sbOn=false;
 function sbCfg(){var c=null;try{c=JSON.parse(localStorage.getItem('aarambh_sbcfg')||'null')}catch(e){}c=c&&c.url&&c.key?c:(SB_DEFAULT.url&&SB_DEFAULT.key?SB_DEFAULT:null);return c?{url:String(c.url).replace(/\/+$/,''),key:c.key}:null}
 function sbSess(){try{return JSON.parse(localStorage.getItem('aarambh_sb')||'null')}catch(e){return null}}
 function sbSave(x){try{if(x)localStorage.setItem('aarambh_sb',JSON.stringify(x));else localStorage.removeItem('aarambh_sb')}catch(e){}}
