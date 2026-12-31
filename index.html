@@ -514,14 +514,61 @@ details.tuck.dash{border-top:1px dashed var(--line)}
 .schart{margin-top:14px;border-top:1px solid var(--line);padding-top:4px}
 .wkh{margin:20px 0 8px}
 
-.yh{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
-.yw{background:var(--t1);border-radius:20px;padding:14px;color:var(--t1i)}.yt{background:var(--t3);border-radius:20px;padding:14px;color:var(--t3i)}
-.yh .lab{font-size:10px;letter-spacing:.07em}
-.yh input{display:block;width:100%;border:0;background:none;color:var(--fg);padding:0;min-height:30px;font-size:13px}.yh input:focus{outline:1.5px solid var(--red);outline-offset:2px;border-radius:6px}
-.yh .yword{font:600 32px/1.15 'Cormorant Garamond',Georgia,serif;margin-top:4px;min-height:40px}.yh .ytheme{font-size:12px;color:var(--t1i)}
-.ywl{display:flex;align-items:center;gap:8px;margin-top:14px}
-.ywh{width:170px;flex:none}.ywh svg{width:100%;height:auto}.ywh.ph{height:170px;display:grid;place-items:center;text-align:center;font-size:12px;color:var(--mute);border:1px dashed var(--line);border-radius:50%;padding:20px}
-.ysc{flex:1}.ysc .lab{font-size:10px;letter-spacing:.07em;color:var(--mute);margin-bottom:4px}.ysc div:not(.lab){display:flex;justify-content:space-between;font-size:13px;padding:3px 0;border-top:1px solid var(--line)}
+.yh{display:flex;flex-direction:column;gap:16px;margin-top:22px}
+@media(min-width:760px){.yh{flex-direction:row;gap:20px}.yh>div{flex:1}}
+.yw,.yt{border-radius:26px;padding:22px 22px 24px}
+.yw{background:var(--t1);color:var(--t1i)}.yt{background:var(--t3);color:var(--t3i)}
+.yh .lab{font-size:10px;letter-spacing:.09em}
+.yh input{display:block;width:100%;border:0;background:none;color:var(--fg);padding:0;min-height:44px;font-size:15px;border-radius:0}
+.yh input:focus{outline:1.5px solid var(--red);outline-offset:3px;border-radius:8px}
+.yh .yword{font:600 42px/1.1 'Cormorant Garamond',Georgia,serif;margin:12px 0 16px;min-height:56px}
+.yfield,.y3 label{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:16px;padding:2px 16px}
+.yh .ytheme{font-size:14px}
+.y3{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.y3 label{padding:4px 16px 4px 12px}
+.y3 b{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--t3i);color:var(--t3);font:600 16px 'Cormorant Garamond',Georgia,serif}
+.yhero{margin-top:14px;background:var(--card);border-radius:28px;padding:22px 10px 20px;text-align:center}
+.yhero .lab{font-size:10px;letter-spacing:.09em;color:var(--mute)}.yhero .ysub{font-size:13px;color:var(--mute);margin-top:4px;padding:0 10px}
+.ywh2{width:100%;max-width:440px;margin:8px auto 0}.ywh2 svg{width:100%;height:auto;display:block;overflow:visible}
+.ywh2 .yl{cursor:pointer;outline:none}.ywh2 .yl text{font-size:11px;fill:var(--fg)}.ywh2 .yl .sn{font-weight:700;fill:var(--red)}.ywh2 .yl .sn.z{fill:var(--mute);font-weight:400}
+.ywh2 .yl .hit{fill:transparent;transition:fill .2s}.ywh2 .yl:hover .hit,.ywh2 .yl:focus-visible .hit{fill:rgba(245,165,36,.16)}
+.yavg{display:flex;align-items:baseline;justify-content:center;gap:8px;margin-top:10px}.yavg b{font:600 46px/1 'Cormorant Garamond',Georgia,serif}.yavg span{font-size:13px;color:var(--mute)}
+.yhero .ynote{font-size:13px;color:var(--mute);margin-top:4px;padding:0 14px}.yhero .yscore{margin-top:12px}
+.yidx{margin-top:10px}.yidx>summary{list-style:none;cursor:pointer;min-height:50px;display:flex;align-items:center;gap:10px;padding:0 6px;font-size:14px}
+.yidx>summary::-webkit-details-marker{display:none}.yidx>summary span:first-child{flex:1}.yidx>summary::after{content:'\25B8';color:var(--mute);transition:transform .25s}.yidx[open]>summary::after{transform:rotate(90deg)}
+.yig{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:2px 0 8px}
+.yic{display:flex;justify-content:space-between;align-items:center;min-height:46px;padding:0 16px;border-radius:14px;background:var(--card);border:0}.yic b{font-weight:600}
+.yar{background:var(--card);border-radius:22px;margin-top:10px;overflow:hidden;scroll-margin-top:16px;transition:box-shadow .3s}
+.yar.on{box-shadow:0 0 0 1.5px var(--red)}
+.yar .yah{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:8px 20px;background:none;border:0;border-radius:0;text-align:left}
+.yd{flex:none;width:11px;height:11px;border-radius:50%;border:1.6px solid var(--mute)}.yd.w{background:var(--red);border-color:var(--red)}
+.ya{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.ya b{font-weight:500;font-size:16px}.ya small{color:var(--mute);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yn{flex:none;font-size:12px;color:var(--mute)}
+.yc{flex:none;width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);transition:transform .3s;margin:0 4px 4px}.yar.on .yc{transform:rotate(-135deg);margin:4px 4px 0}
+.yab{display:grid;grid-template-rows:0fr;transition:grid-template-rows .32s ease}.yar.on .yab{grid-template-rows:1fr}
+.yai{min-height:0;overflow:hidden;padding:0 20px;visibility:hidden;transition:visibility 0s .32s}.yar.on .yai{padding-bottom:20px;visibility:visible;transition:visibility 0s}
+.yai textarea{width:100%}
+.yar~.lab2{margin-top:32px}
+.rvi{display:flex;align-items:flex-start;gap:14px;padding:14px 0;border-top:1px solid var(--line)}.rvi:first-child{border-top:0}
+.rvi .rvc{flex:none;width:28px;height:28px;border-radius:50%;padding:0;border:1.8px solid var(--mute);background:none;display:grid;place-items:center;font-size:14px;line-height:1}
+.rvi.on .rvc{background:var(--red);border-color:var(--red);color:var(--on)}
+.rvt{flex:1;min-width:0}.rvt b{display:block;font-weight:500}.rvt small{display:block;color:var(--mute);font-size:12.5px;margin-top:2px;line-height:1.4}
+.rvi.on .rvt b{color:var(--mute);text-decoration:line-through}.rvl2{flex:none;font-size:12.5px;padding-top:4px}.rvl2 a,.rvl2 button{color:var(--red);background:none;border:0;padding:0}
+.scw{overflow-x:auto;margin:16px -2px 0;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+.sct{border-collapse:separate;border-spacing:0;min-width:100%;font-size:12px}
+.sct th,.sct td{padding:0;text-align:center}
+.sct .sc0{position:sticky;left:0;z-index:2;background:var(--bg);text-align:left;min-width:132px;max-width:160px;padding:10px 12px 10px 2px;font-weight:500;font-size:13px;border-bottom:1px solid var(--line)}
+.sct .sc0 small{display:block;color:var(--mute);font-weight:400;font-size:11px;margin-top:2px}
+.sct thead th{font-weight:400;color:var(--mute);font-size:11px;padding:0 0 6px;border:0}.sct thead .sc0{border:0}
+.sct .scb{min-width:38px;min-height:30px;padding:0;border:0;background:none;color:var(--mute);font-size:12px;border-radius:8px}
+.sct th.now .scb{color:var(--red);font-weight:700}
+.sct td{border-bottom:1px solid var(--line);min-width:42px;padding:7px 2px}
+.sct td i{display:inline-block;min-width:36px;padding:6px 0;border-radius:9px;font-style:normal;font-size:11.5px}
+.sct td i.m{background:var(--red);color:var(--on)}.sct td i.p{background:var(--t2);color:var(--t2i)}.sct td i.z{border:1px solid var(--line);color:var(--mute)}
+.sct td.f i{opacity:.3}.sct td.now i.z{border-color:var(--mute)}
+.sct td.tot,.sct th.tot{min-width:54px;font-weight:600;padding-left:8px}
+.sct tr.scs td,.sct tr.scs th{border-bottom:0;padding-top:12px}.sct tr.scs .sc0{font-weight:600}
+
 .ysp{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .ysp a{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 12px;text-decoration:none;color:var(--fg)}.ysp a.now{background:var(--t2);border-color:transparent}
 .ysp .b{font:600 18px 'Cormorant Garamond',Georgia,serif}.ysp .d{font-size:12px;color:var(--mute)}
@@ -589,7 +636,7 @@ select{max-width:100%;min-width:0;text-overflow:ellipsis}
  body[data-view=print] #rail,body[data-view=settings] #rail,body[data-view=close] #rail{display:none}
  main{max-width:none;padding:48px clamp(20px,3vw,48px) 64px}
  #app>section{max-width:820px}
- body[data-view=week] #app>section,body[data-view=month] #app>section,body[data-view=sprint] #app>section,body[data-view=year] #app>section{max-width:none}
+ body[data-view=week] #app>section,body[data-view=month] #app>section,body[data-view=sprint] #app>section,body[data-view=year] #app>section,body[data-view=scorecard] #app>section{max-width:none}
 }
 .rl-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
 .rl-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
@@ -631,7 +678,7 @@ select{max-width:100%;min-width:0;text-overflow:ellipsis}
 }
 @media(max-width:999px){.wboard{display:none}}
 
-@media(min-width:1000px) and (max-width:1299px){body[data-view=week] #rail,body[data-view=month] #rail,body[data-view=sprint] #rail,body[data-view=year] #rail{display:none}}
+@media(min-width:1000px) and (max-width:1299px){body[data-view=week] #rail,body[data-view=month] #rail,body[data-view=sprint] #rail,body[data-view=year] #rail,body[data-view=scorecard] #rail{display:none}}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -643,7 +690,7 @@ select{max-width:100%;min-width:0;text-overflow:ellipsis}
 <aside id="rail" aria-label="This week at a glance"></aside>
 <div id="toast" role="status"></div>
 <script>
-var KEY='aarambh2027',D0={medT:{},tasks:[],habits:[],habitLogs:{},med:{},xName:'X-factor',day:{},tx:[],income:{},budget:{},fin:{},fixed:{},sgoal:{},sp:{},year:{},mplan:{},wplan:{},journal:[],goals:[]};
+var KEY='aarambh2027',D0={medT:{},tasks:[],habits:[],habitLogs:{},med:{},xName:'X-factor',day:{},tx:[],income:{},budget:{},fin:{},fixed:{},sgoal:{},sp:{},year:{},mplan:{},wplan:{},wrev:{},wkStart:'mon',journal:[],goals:[]};
 var S;try{S=Object.assign({},D0,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){S=Object.assign({},D0)}
 (function(){var h=location.hash||'';if(h.indexOf('access_token=')>0||h.indexOf('error_description=')>0){try{var q=new URLSearchParams(h.replace(/^#/,''));if(q.get('access_token')){var ex=+q.get('expires_in')||3600;localStorage.setItem('aarambh_sb',JSON.stringify({at:q.get('access_token'),rt:q.get('refresh_token'),exp:Date.now()+ex*1000,em:'',id:''}))}else window.__sbErr=q.get('error_description')}catch(e){}history.replaceState(null,'',location.pathname+location.search+'#today');}})();
 var view=(location.hash||'#today').slice(1),date=iso(new Date()),month=date.slice(0,7),confirmId=null,showData=false,saveFail=false;
@@ -657,7 +704,11 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;
 function inr(n){return '₹'+Math.round(n).toLocaleString('en-IN')}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));saveFail=false}catch(e){saveFail=true}if(typeof syncPush==='function')syncPush()}
 function toast(m){var t=document.getElementById('toast');t.textContent=m;t.className='on';clearTimeout(toast.t);toast.t=setTimeout(function(){t.className=''},1600)}
-function weekStart(s){var d=pd(s),w=(d.getDay()+6)%7;return addDays(s,-w)}
+function ws0(){return S.wkStart==='sun'?0:1}
+function weekOff(s){return (pd(s).getDay()-ws0()+7)%7}
+function weekStart(s){return addDays(s,-weekOff(s))}
+function wkKey(ws){return ws0()===1?ws:addDays(ws,1)}
+function wkL(){return S.wkStart==='sun'?'SMTWTFS':'MTWTFSS'}
 function fmt(s,o){return pd(s).toLocaleDateString('en-IN',o||{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
 function pct(a,b){return b?Math.round(a/b*100):null}
 function dayTasks(d){return S.tasks.filter(function(t){return t.date===d&&!t.dropped&&!t.k})}
@@ -854,7 +905,7 @@ function pLog(d){var ev=evsOf(d),nt=(S.journal||[]).filter(function(e){return e.
  for(y=g;y<H;y+=g)for(x=g;x<W;x+=g)dots+='<circle cx="'+x+'" cy="'+y+'" r="1.1"/>';
  return '<div class="ph" style="margin-top:10px">Rapid log</div><div class="mute" style="font-size:10px;text-transform:none;letter-spacing:0;margin-bottom:2px">• task   × done   &gt; moved   &lt; scheduled   ○ event   — note   * priority</div>'+ev.map(function(t){return '<div class="pl">○ '+(t.tm?'<b>'+esc(t.tm)+'</b> ':'')+esc(t.text)+'</div>'}).join('')+nt.map(function(e){return '<div class="pl">— '+esc(e.text)+'</div>'}).join('')+'<svg viewBox="0 0 '+W+' '+H+'" width="100%" style="display:block" aria-hidden="true" fill="#999">'+dots+'</svg>'}
 function pWeek(d){
- var ws=weekStart(d),days=[0,1,2,3,4,5,6].map(function(i){return addDays(ws,i)}),all=weekTasks(d),hs=activeHabits(),L=MN(),lbl=days.map(function(x,i){return 'MTWTFSS'[i]+' '+pd(x).getDate()});
+ var ws=weekStart(d),days=[0,1,2,3,4,5,6].map(function(i){return addDays(ws,i)}),all=weekTasks(d),hs=activeHabits(),L=MN(),lbl=days.map(function(x,i){return wkL()[i]+' '+pd(x).getDate()});
  var h='<div class="pt">Aarambh 2027 · Week</div><h2>'+fmt(ws,{day:'numeric',month:'short'})+' to '+fmt(days[6],{day:'numeric',month:'short'})+'</h2><p>Tasks done: <b>'+pdn(all)+' of '+all.length+'</b></p>';
  h+='<div class="pg">'+days.map(function(x){return '<div class="pb"><div class="pt">'+fmt(x,{weekday:'short',day:'numeric',month:'short'})+'</div>'+pTasks(dayTasks(x))+'</div>'}).join('')+'</div>';
  var sp=null,wi=0;for(var i=0;i<4;i++){var s=getSp(i);if(ws>=s.start&&ws<=addDays(s.start,83)){sp=s;wi=Math.floor((pd(ws)-pd(s.start))/6048e5)}}
@@ -864,14 +915,14 @@ function pWeek(d){
  var wd=sp?(sp.weeks[wi]||{}):{};
  return h+'<div class="pg"><div><div class="ph">Wins</div>'+esc(wd.wins||'')+'<div class="pl"></div><div class="pl"></div><div class="pl"></div></div><div><div class="ph">Adjust for next week</div>'+esc(wd.adjust||'')+'<div class="pl"></div><div class="pl"></div><div class="pl"></div></div></div>'}
 function pMonth(m){
- var dim=new Date(+m.slice(0,4),+m.slice(5,7),0).getDate(),off=(pd(m+'-01').getDay()+6)%7,today=iso(new Date()),i,cells='',last=m+'-'+dim,
+ var dim=new Date(+m.slice(0,4),+m.slice(5,7),0).getDate(),off=weekOff(m+'-01'),today=iso(new Date()),i,cells='',last=m+'-'+dim,
  el=today<m+'-01'?0:today>last?dim:+today.slice(8),L=MN(),hs=activeHabits(),inc=S.income[m]||0,fx=S.fixed[m]||0,sg=S.sgoal[m]||0,b=S.budget[m]||{},
  tx=S.tx.filter(function(t){return t.date.slice(0,7)===m}),sp=tx.reduce(function(a,t){return a+t.amt},0);
  for(i=0;i<off;i++)cells+='<div></div>';
  for(i=1;i<=dim;i++){var d=m+'-'+(i<10?'0':'')+i,tl=dayTasks(d);cells+='<div><b>'+i+'</b>'+(tl.length?'<div class="mute">'+pdn(tl)+'/'+tl.length+'</div>':'')+'</div>'}
  var pc=function(n){return el?Math.round(n/el*100)+'%':'–'};
  var h='<div class="pt">Aarambh 2027 · Month</div><h2>'+pd(m+'-01').toLocaleDateString('en-IN',{month:'long',year:'numeric'})+'</h2>';
- h+='<div class="pcal">'+['M','T','W','T','F','S','S'].map(function(x){return '<div class="pt" style="min-height:0;text-align:center">'+x+'</div>'}).join('')+cells+'</div><p class="mute">Each date shows tasks done / planned.</p>';
+ h+='<div class="pcal">'+wkL().split('').map(function(x){return '<div class="pt" style="min-height:0;text-align:center">'+x+'</div>'}).join('')+cells+'</div><p class="mute">Each date shows tasks done / planned.</p>';
  var P=(S.mplan||{})[m]||{};h+='<div class="pg"><div><div class="ph">Theme</div><div class="pl">'+esc(P.theme||'')+'</div><div class="ph">Top 3 priorities</div>'+[P.p1,P.p2,P.p3].map(function(v,k){return '<div class="pl">'+(k+1)+'. '+esc(v||'')+'</div>'}).join('')+'</div><div><div class="ph">Objectives</div><div class="pl">'+esc(P.obj||'')+'</div><div class="ph">Important dates</div><div class="pl">'+esc(P.dates||'')+'</div><div class="ph">Wellbeing</div><div class="pl">'+esc(P.well||'')+'</div></div></div>';
  h+='<div class="pg"><div><div class="ph">Kakeibo</div><table class="pgt"><tr><th></th><th>Plan</th><th>Actual</th></tr>'+CATS.map(function(c){return '<tr><td>'+c+'</td><td>'+(b[c]?inr(b[c]):'')+'</td><td>'+inr(tx.filter(function(t){return t.cat===c}).reduce(function(a,t){return a+t.amt},0))+'</td></tr>'}).join('')+'</table>'
  +'<p>Income '+inr(inc)+' · Fixed costs '+inr(fx)+'<br>Savings goal '+inr(sg)+' · Saved so far <b>'+inr(inc-fx-sp)+'</b></p></div>'
@@ -906,9 +957,9 @@ V.plan=function(){
  for(i=0;i<4;i++){var s=getSp(i);if(ws>=s.start&&ws<=addDays(s.start,83)){sp=s;wi=Math.floor((pd(ws)-pd(s.start))/6048e5)}}
  var sw2=sp?spWeek(sp,wi):null,focus=sp&&(sp.weeks[wi]||{}).focus;
  h+='<div class="tile"><h3>Week of '+fmt(ws,{day:'numeric',month:'short'})+'</h3><div class="row" style="flex-wrap:nowrap;gap:18px">'+ring(pct(sum,63))+'<div><div class="big">'+fl.filter(function(n){return n>0}).length+'/7</div><div class="mute">days with a plan</div></div></div>'
- +colsChart(fl.map(function(n){return n/9}),['M','T','W','T','F','S','S'])+pRow('Task slots planned',sum+' of 63',pct(sum,63))
+ +colsChart(fl.map(function(n){return n/9}),wkL().split(''))+pRow('Task slots planned',sum+' of 63',pct(sum,63))
  +(sp?pRow('Sprint tactic check-ins planned',String(sw2.pl),null)+pRow('Week focus',focus?'Set':'Not set',focus?100:0):pRow('12-week sprint','None running this week',null))+'</div></div>';
- var dim=new Date(+m.slice(0,4),+m.slice(5,7),0).getDate(),off=(pd(m+'-01').getDay()+6)%7,pl=0,heat='',mf=[];
+ var dim=new Date(+m.slice(0,4),+m.slice(5,7),0).getDate(),off=weekOff(m+'-01'),pl=0,heat='',mf=[];
  for(i=1;i<=dim;i++){var f=fill(m+'-'+(i<10?'0':'')+i);mf.push(f);if(f>0)pl++}
  for(i=0;i<off;i++)heat+='<span style="background:none"></span>';
  mf.forEach(function(f,k){heat+='<span style="'+(f?'background:rgba(245,165,36,'+(.15+.85*f/9)+');color:#1a1204':'')+'">'+(k+1)+'</span>'});
@@ -975,7 +1026,7 @@ function hSummary(hs){var today=iso(new Date()),m=today.slice(0,7),lm=mPrev(m),w
  return '<h3>Summaries</h3><div class="tile"><table class="sumt"><tr><th></th><th>This week</th><th>This month</th><th>Last month</th></tr>'+hs.map(function(x){var w=x.freq==='times'?null:hCount(x,ws,today),wk=0,i;if(x.freq==='times'){for(i=0;i<7;i++)if(hOn(x,addDays(ws,i)))wk++}
   var a=hCount(x,m+'-01',mEnd(m)),b=hCount(x,lm+'-01',mEnd(lm)),f=function(c){return c.sched?c.done+' of '+c.sched:'–'};
   return '<tr><td>'+esc(x.name)+'</td><td>'+(w?f(w):wk+' of '+(x.n||3))+'</td><td>'+f(a)+'</td><td>'+f(b)+'</td></tr>'}).join('')+'</table><p class="mute" style="margin:8px 0 0">Counts only the days a habit was scheduled and not paused.</p></div>'}
-function hCalHtml(x){var m=hCalM||iso(new Date()).slice(0,7),dim=new Date(+m.slice(0,4),+m.slice(5,7),0).getDate(),off=(pd(m+'-01').getDay()+6)%7,c='',i,today=iso(new Date());
+function hCalHtml(x){var m=hCalM||iso(new Date()).slice(0,7),dim=new Date(+m.slice(0,4),+m.slice(5,7),0).getDate(),off=weekOff(m+'-01'),c='',i,today=iso(new Date());
  for(i=0;i<off;i++)c+='<span></span>';
  for(i=1;i<=dim;i++){var d=m+'-'+PADD(i),on=hOn(x,d),sc=hSched(x,d)&&!hPaused(x,d);c+='<button class="hcd'+(on?' on':'')+(sc?'':' off')+(d>today?' fut':'')+'" data-a="hlog" data-id="'+x.id+'" data-d="'+d+'" aria-label="'+fmt(d,{weekday:'long',day:'numeric',month:'long'})+(on?', done':'')+'">'+i+'</button>'}
  var cnt=hCount(x,m+'-01',mEnd(m));
@@ -1000,36 +1051,56 @@ function monthExtra(m,P){var hs=activeHabits(),today=iso(new Date()),b=S.budget[
  var ft='<div class="tile"><h3>Financial plan</h3>'+(inc||Object.keys(b).length?'<div class="row"><span style="flex:1">Income</span><b>'+inr(inc)+'</b></div><div class="row"><span style="flex:1">Fixed costs</span><b>'+inr(fx)+'</b></div><div class="row"><span style="flex:1">Savings goal</span><b>'+inr(sg)+'</b></div>'+CATS.filter(function(c){return b[c]}).map(function(c){var a=tx.filter(function(t){return t.cat===c}).reduce(function(s2,t){return s2+t.amt},0);return '<div style="padding-top:6px"><div class="row"><span style="flex:1">'+c+'</span><span class="mute">'+inr(a)+' of '+inr(b[c])+'</span></div>'+bar(pct(a,b[c]),a>b[c])+'</div>'}).join(''):'<p class="empty">No plan for this month yet.</p>')+'<div class="row" style="margin-top:10px"><a class="pill" href="#finances" data-a="gomonth" data-m="'+m+'">Open Kakeibo</a></div></div>';
  return '<div class="bento">'+ht+ft+'</div>'}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-a="gomonth"]');if(b)month=b.dataset.m});
-function homeExtra(today){var y=yr(),sp=null,i,wsd=weekStart(today),out='',up=S.tasks.filter(function(t){return t.date>today&&t.date<=addDays(today,7)&&!t.done&&!t.dropped}).sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:a.tier-b.tier}),
+function homeExtra(today){var y=yr(),sp=null,i,wsd=weekStart(today),out='',rvc=((S.wrev||{})[wkKey(wsd)]||{}).c||{},rvn=WRV.filter(function(r){return rvc[r[0]]}).length,up=S.tasks.filter(function(t){return t.date>today&&t.date<=addDays(today,7)&&!t.done&&!t.dropped}).sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:a.tier-b.tier}),
  js=(S.journal||[]).slice().sort(function(a,b){return a.date<b.date?1:-1}).slice(0,2),dy=S.day[addDays(today,-1)]||{},dt=S.day[today]||{};
  for(i=0;i<4;i++){var s2=getSp(i);if(today>=s2.start&&today<=addDays(s2.start,83))sp=[i,s2]}
  var top=(y.top3||[]).filter(Boolean);
+ if(today>=addDays(wsd,5)&&rvn<WRV.length)out+='<a class="tlk" href="#week" data-a="wk" data-n="0">Weekly review \u00b7 '+rvn+' of '+WRV.length+' done \u203a</a>';
  out+='<div class="tile" style="margin-top:14px"><h3>Theme and intention</h3>'+((y.word||y.theme||top.length||(sp&&(sp[1].theme||sp[1].goals.length)))?(y.word||y.theme?'<div class="row"><b class="mt">'+esc(y.word||'')+'</b><span class="mute">'+esc(y.theme||'')+'</span></div>':'')+(sp?'<div class="pt" style="margin-top:8px">Sprint '+(sp[0]+1)+(sp[1].theme?' · '+esc(sp[1].theme):'')+'</div>'+sp[1].goals.map(function(g){return '<div class="pl">'+esc(g)+'</div>'}).join(''):'')+(top.length?'<div class="pt" style="margin-top:8px">Top 3 for 2027</div>'+top.map(function(t){return '<div class="pl">'+esc(t)+'</div>'}).join(''):''):'<p class="empty">Set a word, a theme and your top 3 in <a href="#year" class="red">My Year</a>.</p>')+'</div>';
  out+='<div class="bento"><div class="tile"><h3>Coming up</h3>'+(up.length?up.slice(0,6).map(function(t){return '<div class="task"><span class="t">'+esc(t.text)+'</span><span class="mute">'+fmt(t.date,{weekday:'short',day:'numeric'})+'</span></div>'}).join(''):'<p class="empty">Nothing planned for the next 7 days.</p>')+'</div>'
  +'<div class="tile"><h3>Recent reflections</h3>'+((js.length||dy.well||dy.learn||dt.well||dt.learn)?[dt,dy].filter(function(x){return x.well||x.learn}).map(function(x,k){return '<div class="mute" style="margin-bottom:6px"><span class="pt">'+(k?'Yesterday':'Today')+'</span><br>'+esc(x.well||x.learn)+'</div>'}).join('')+js.map(function(e){return '<div style="margin-bottom:8px"><span class="pt">'+fmt(e.date,{day:'numeric',month:'short'})+' · '+esc(e.type)+'</span><br>'+esc(e.text.length>110?e.text.slice(0,110)+'…':e.text)+'</div>'}).join(''):'<p class="empty">Reflections you write will show up here.</p>')+'</div></div>';
  return out}
+var yAr=null;
+function yearWheel(y){var N=DOMAINS.length,cxx=180,cyy=174,R=120,
+ pt=function(i,f){var a=-Math.PI/2+i*2*Math.PI/N;return [cxx+Math.cos(a)*R*f,cyy+Math.sin(a)*R*f,Math.cos(a),Math.sin(a)]},
+ sc=DOMAINS.map(function(d){return ((y.areas[d]||{}).score||0)/10}),any=sc.some(function(v){return v>0}),
+ rg=[.2,.4,.6,.8,1].map(function(f){return '<polygon points="'+DOMAINS.map(function(_,i){var p=pt(i,f);return p[0].toFixed(1)+','+p[1].toFixed(1)}).join(' ')+'" fill="none" stroke="var(--line)"/>'}).join(''),
+ sp=DOMAINS.map(function(_,i){var p=pt(i,1);return '<line x1="'+cxx+'" y1="'+cyy+'" x2="'+p[0].toFixed(1)+'" y2="'+p[1].toFixed(1)+'" stroke="var(--line)"/>'}).join(''),
+ poly=any?'<polygon class="rd" points="'+sc.map(function(f,i){var p=pt(i,Math.max(f,.03));return p[0].toFixed(1)+','+p[1].toFixed(1)}).join(' ')+'" fill="rgba(245,165,36,.25)" stroke="var(--red)" stroke-width="1.8" style="transform-origin:'+cxx+'px '+cyy+'px;filter:drop-shadow(0 0 8px rgba(245,165,36,.6))"/>'+sc.map(function(f,i){if(!f)return '';var p=pt(i,f);return '<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="3.4" fill="var(--red)"/>'}).join(''):'',
+ lb=DOMAINS.map(function(d,i){var p=pt(i,1.13),c=p[2],sn=p[3],an=Math.abs(c)<.3?'middle':(c>0?'start':'end'),x=p[0]+(Math.abs(c)<.3?0:(c>0?5:-5)),yy=p[1]+(sn<-.5?-12:(sn>.5?10:2)),v=(y.areas[d]||{}).score;
+  return '<g class="yl" data-yar="'+esc(d)+'" role="button" tabindex="0" aria-label="'+esc(d)+(v?', 2026 score '+v+' of 10':', not scored')+'. Open its 2027 plan"><circle class="hit" cx="'+x.toFixed(1)+'" cy="'+(yy+6).toFixed(1)+'" r="27"/><text x="'+x.toFixed(1)+'" y="'+yy.toFixed(1)+'" text-anchor="'+an+'">'+esc(d)+'</text><text class="sn'+(v?'':' z')+'" x="'+x.toFixed(1)+'" y="'+(yy+13).toFixed(1)+'" text-anchor="'+an+'">'+(v||'\u2013')+'</text></g>'}).join('');
+ return '<svg viewBox="0 0 360 360" role="group" aria-label="Wheel of life, 2026 scores by area">'+rg+sp+poly+lb+'</svg>'}
+function yarHtml(y,A){var written=DOMAINS.filter(function(d){return (A(d).goal||'').trim()}).length,
+ h='<h3 style="margin-top:28px">2027 by life area</h3><p class="mute" id="yarc" style="margin:2px 0 8px">'+written+' of '+DOMAINS.length+' written \u00B7 tap an area to open it</p>';
+ DOMAINS.forEach(function(d,k){var a=A(d),gl=S.goals.filter(function(g){return g.domain===d}),on=yAr===d,gt=(a.goal||'').trim(),id='yab'+k;
+  h+='<div class="yar'+(on?' on':'')+'" data-d="'+esc(d)+'"><button type="button" class="yah" data-yar="'+esc(d)+'" data-tog="1" aria-expanded="'+on+'" aria-controls="'+id+'"><span class="yd'+(gt?' w':'')+'"></span><span class="ya"><b>'+esc(d)+'</b><small>'+(gt?esc(gt):'Not written yet')+'</small></span>'+(gl.length?'<span class="yn">'+gl.length+(gl.length>1?' goals':' goal')+'</span>':'')+'<span class="yc" aria-hidden="true"></span></button>'
+  +'<div class="yab" id="'+id+'"><div class="yai">'+(a.score?'<div class="mute" style="font-size:12px;margin-bottom:8px">2026 score: '+a.score+' of 10</div>':'')+'<textarea data-y="area" data-d="'+esc(d)+'" data-k="goal" placeholder="What should be true by December 2027?" aria-label="'+esc(d)+' in 2027">'+esc(a.goal||'')+'</textarea><div class="row" style="margin-top:8px"><button data-a="ytrack" data-d="'+esc(d)+'">Track as a goal</button></div>'
+  +gl.map(function(g){var p=goalProg(g);return '<div style="padding-top:10px"><div class="row"><span style="flex:1">'+esc(g.name)+'</span><span class="mute">'+(p.total?p.done+' of '+p.total+' tasks':'No tasks yet')+'</span></div>'+bar(pct(p.done,p.total))+'</div>'}).join('')+'</div></div></div>'});
+ return h}
 V.year=function(){
  var y=yr(),A=function(d){return y.areas[d]=y.areas[d]||{}},sc=DOMAINS.map(function(d){return (A(d).score||0)/10}),
  h='';
- h+='<div class="yh"><div class="yw"><div class="lab">WORD OF THE YEAR</div><input type="text" class="yword" data-y="word" placeholder="One word" aria-label="Word of the year" value="'+esc(y.word||'')+'"><input type="text" class="ytheme" data-y="theme" placeholder="Theme, e.g. Build the foundation" aria-label="Theme" value="'+esc(y.theme||'')+'"></div><div class="yt"><div class="lab">TOP 3</div>'+[0,1,2].map(function(i){return '<input type="text" data-y="top3" data-n="'+i+'" aria-label="Top '+(i+1)+'" placeholder="'+(i+1)+'." value="'+esc(y.top3[i]||'')+'">'}).join('')+'</div></div>';
- var anyS=sc.some(function(x){return x>0});
- h+='<div class="ywl">'+(anyS?'<div class="ywh">'+wheelSvg(sc,DOMAINS.map(function(d){return d.slice(0,3)}))+'</div>':'<div class="ywh ph"><span>Score your life areas to draw the wheel</span></div>')+'<div class="ysc"><div class="lab">2026 BY LIFE AREA</div>'+DOMAINS.map(function(d,i){return '<div><span>'+esc(d)+'</span><b>'+(A(d).score||'\u2013')+'</b></div>'}).join('')+'</div></div>';
+ var scd=DOMAINS.filter(function(d){return A(d).score}),avg=scd.length?scd.reduce(function(t,d){return t+A(d).score},0)/scd.length:0,hi=null,lo=null;
+ scd.forEach(function(d){if(!hi||A(d).score>A(hi).score)hi=d;if(!lo||A(d).score<A(lo).score)lo=d});
+ h+='<div class="yhero"><div class="lab">WHEEL OF LIFE \u00B7 2026</div><div class="ysub">Your 2026 scores. Tap an area to plan it for 2027.</div><div class="ywh2">'+yearWheel(y)+'</div>'
+  +(scd.length?'<div class="yavg"><b>'+avg.toFixed(1)+'</b><span>average of 10 \u00B7 '+scd.length+' of '+DOMAINS.length+' scored</span></div>'+(scd.length>1&&hi!==lo?'<div class="ynote">Strongest: '+esc(hi)+' \u00B7 Most room: '+esc(lo)+'</div>':'')
+   :'<div class="ynote">Score your 2026 life areas to draw your wheel.</div><button class="yscore" data-yscore="1">Score them now</button>')+'</div>';
+ h+='<details class="yidx"><summary><span>Scores by area</span><span class="mute">'+(scd.length?'average '+avg.toFixed(1):'none scored yet')+'</span></summary><div class="yig">'+DOMAINS.map(function(d){return '<button type="button" class="yic" data-yar="'+esc(d)+'"><span>'+esc(d)+'</span><b>'+(A(d).score||'\u2013')+'</b></button>'}).join('')+'</div></details>';
+ h+='<div class="yh"><div class="yw"><div class="lab">WORD OF THE YEAR</div><input type="text" class="yword" data-y="word" placeholder="One word" aria-label="Word of the year" value="'+esc(y.word||'')+'"><div class="yfield"><input type="text" class="ytheme" data-y="theme" placeholder="Theme, e.g. Build the foundation" aria-label="Theme" value="'+esc(y.theme||'')+'"></div></div><div class="yt"><div class="lab">TOP 3 PRIORITIES</div><div class="y3">'+[0,1,2].map(function(i){return '<label><b>'+(i+1)+'</b><input type="text" data-y="top3" data-n="'+i+'" aria-label="Priority '+(i+1)+'" placeholder="Priority '+(i+1)+'" value="'+esc(y.top3[i]||'')+'"></label>'}).join('')+'</div></div></div>';
+ h+=yarHtml(y,A);
  h+='<div class="lab2">FOUR SPRINTS</div><div class="ysp">'+[0,1,2,3].map(function(k){var q=getSp(k),cur=iso(new Date())>=q.start&&iso(new Date())<=addDays(q.start,83);return '<a class="'+(cur?'now':'')+'" href="#sprint" data-a="sn" data-n="'+k+'"><div class="b">Sprint '+(k+1)+'</div><div class="d">'+fmt(q.start,{day:'numeric',month:'short'})+' \u2013 '+fmt(addDays(q.start,83),{day:'numeric',month:'short'})+'</div></a>'}).join('')+'</div>';
- h+='<details class="tuck"><summary>Vision, outcomes and key milestones</summary>';
+ h+='<details class="tuck" data-tk="vi"'+(yOpen.tk_vi?' open':'')+'><summary>Vision, outcomes and key milestones</summary>';
  h+='<div class="tile" style="margin-top:14px"><h3>Vision</h3><textarea data-y="vision" placeholder="Describe your life on 31 December 2027.">'+esc(y.vision||'')+'</textarea></div>';
  h+='<div class="tile" style="margin-top:14px"><h3>Desired outcomes</h3><textarea data-y="outcomes" placeholder="What results do you want from 2027?">'+esc(y.outcomes||'')+'</textarea></div>'+ymHtml(y);
- h+='</details><details class="tuck"><summary>Look back at 2026 and score each area</summary>';
+ h+='</details><details class="tuck" data-tk="lb"'+(yOpen.tk_lb?' open':'')+'><summary>Look back at 2026 and score each area</summary>';
  h+='<h3>Look back at 2026</h3>'+yLook(y);
  h+='<details class="tile dt" data-dt="lb" style="margin-top:14px"'+(yOpen.lb?' open':'')+'><summary>Score and review each life area <span class="mute">'+DOMAINS.filter(function(d){return A(d).score}).length+' of '+DOMAINS.length+' scored</span></summary>'+DOMAINS.map(function(d){var a=A(d);return '<div class="tile" style="margin-top:14px"><div class="row"><b class="mt" style="flex:1">'+d+'</b><span class="mute">2026 score</span></div><div class="dcs">'+[1,2,3,4,5,6,7,8,9,10].map(function(n){return '<button class="dc'+(a.score>=n?' on':'')+'" data-a="ys" data-d="'+d+'" data-n="'+n+'" aria-label="'+d+' score '+n+'">'+n+'</button>'}).join('')+'</div>'
   +'<div class="pg"><div><div class="pt">Went well</div><textarea data-y="area" data-d="'+d+'" data-k="well">'+esc(a.well||'')+'</textarea></div><div><div class="pt">Did not</div><textarea data-y="area" data-d="'+d+'" data-k="didnt">'+esc(a.didnt||'')+'</textarea></div></div></div>'}).join('')+'</details>';
  h+='</details>';
- h+='<h3>2027 by life area</h3><details class="tile dt" data-dt="by"'+(yOpen.by?' open':'')+'><summary>What should be true in each area <span class="mute">'+DOMAINS.filter(function(d){return A(d).goal}).length+' of '+DOMAINS.length+' written</span></summary>'+DOMAINS.map(function(d){var a=A(d),gl=S.goals.filter(function(g){return g.domain===d});
-  return '<div class="tile" style="margin-top:14px"><b class="mt">'+d+'</b><textarea data-y="area" data-d="'+d+'" data-k="goal" placeholder="What should be true by December 2027?">'+esc(a.goal||'')+'</textarea><div class="row" style="margin-top:8px"><button data-a="ytrack" data-d="'+d+'">Track as a goal</button></div>'
-  +gl.map(function(g){var p=goalProg(g);return '<div style="padding-top:8px"><div class="row"><span style="flex:1">'+esc(g.name)+'</span><span class="mute">'+(p.total?p.done+' of '+p.total+' tasks':'No tasks yet')+'</span></div>'+bar(pct(p.done,p.total))+'</div>'}).join('')+'</div>'}).join('')+'</details>';
- h+='<details class="tuck"><summary>Stop, start, continue</summary>';
+ h+='<details class="tuck" data-tk="ssc"'+(yOpen.tk_ssc?' open':'')+'><summary>Stop, start, continue</summary>';
  h+='<div class="bento">'+[['stop','Stop'],['start','Start'],['cont','Continue']].map(function(k){return '<div class="tile"><div class="pt">'+k[1]+'</div><textarea data-y="'+k[0]+'">'+esc(y[k[0]]||'')+'</textarea></div>'}).join('')+'</div>';
  h+='</details>';
- return h+'<details class="tuck"><summary>Year-end reflection</summary><textarea data-y="endref" placeholder="Fill this in in December 2027.">'+esc(y.endref||'')+'</textarea></details>'};
+ return h+'<details class="tuck" data-tk="end"'+(yOpen.tk_end?' open':'')+'><summary>Year-end reflection</summary><textarea data-y="endref" placeholder="Fill this in in December 2027.">'+esc(y.endref||'')+'</textarea></details>'};
 document.addEventListener('click',function(e){var b=e.target.closest('[data-a="ys"],[data-a="ytrack"]');if(!b)return;var y=yr(),d=b.dataset.d,a=y.areas[d]=y.areas[d]||{};
  if(b.dataset.a==='ys'){var n=+b.dataset.n;a.score=a.score===n?0:n}
  else{var t=(a.goal||'').trim();if(!t){toast('Write the goal first');return}
@@ -1039,9 +1110,23 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-a="y
 document.addEventListener('change',function(e){var t=e.target,k=t.dataset.y;if(!k)return;var y=yr();
  if(k==='top3')y.top3[+t.dataset.n]=t.value;else if(k==='area'){var a=y.areas[t.dataset.d]=y.areas[t.dataset.d]||{};a[t.dataset.k]=t.value}else y[k]=t.value;
  save();toast('Saved')});
+document.addEventListener('toggle',function(e){var d=e.target;if(d&&d.dataset&&d.dataset.tk)yOpen['tk_'+d.dataset.tk]=d.open},true);
+document.addEventListener('click',function(e){var b=e.target.closest('[data-yar]');
+ if(b){var d=b.dataset.yar,tog=b.dataset.tog==='1',rows=document.querySelectorAll('.yar');if(!rows.length)return;
+  yAr=(tog&&yAr===d)?null:d;
+  rows.forEach(function(r){var on=r.dataset.d===yAr;r.classList.toggle('on',on);r.querySelector('.yah').setAttribute('aria-expanded',on)});
+  var row=document.querySelector('.yar[data-d="'+d+'"]');
+  if(yAr&&row)setTimeout(function(){row.scrollIntoView({behavior:'smooth',block:tog?'nearest':'start'})},tog?340:30);
+  return}
+ var s=e.target.closest('[data-yscore]');
+ if(s){yOpen.tk_lb=true;yOpen.lb=true;var det=document.querySelector('details[data-tk="lb"]');if(det){det.open=true;var inn=det.querySelector('details.dt');if(inn)inn.open=true;det.scrollIntoView({behavior:'smooth',block:'start'})}}});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target&&e.target.matches&&e.target.matches('g[data-yar]')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
+document.addEventListener('change',function(e){var t=e.target;if(!t.matches||!t.matches('textarea[data-k="goal"]'))return;var row=t.closest('.yar');if(!row)return;var v=t.value.trim();
+ row.querySelector('small').textContent=v||'Not written yet';row.querySelector('.yd').classList.toggle('w',!!v);
+ var c=document.getElementById('yarc');if(c)c.textContent=document.querySelectorAll('.yar .yd.w').length+' of '+DOMAINS.length+' written \u00B7 tap an area to open it'});
 var jOld=false,hCal=null,hCalM=null,hOpen=null,hNote=null,jt='all',hend=null,jconf=null,JT=[['daily','Daily'],['weekly','Weekly'],['monthly','Monthly'],['sprint','Sprint'],['annual','Annual'],['gratitude','Gratitude'],['lesson','Lesson'],['memory','Memory'],['observation','Observation']];
 V.month=function(){
- S.mplan=S.mplan||{};var m=month,P=S.mplan[m]=S.mplan[m]||{},dim=new Date(+m.slice(0,4),+m.slice(5,7),0).getDate(),off=(pd(m+'-01').getDay()+6)%7,first=m+'-01',last2=m+'-'+dim,i,heat='',tk=0,dn=0,
+ S.mplan=S.mplan||{};var m=month,P=S.mplan[m]=S.mplan[m]||{},dim=new Date(+m.slice(0,4),+m.slice(5,7),0).getDate(),off=weekOff(m+'-01'),first=m+'-01',last2=m+'-'+dim,i,heat='',tk=0,dn=0,
  tx=S.tx.filter(function(t){return t.date.slice(0,7)===m}),spent=tx.reduce(function(a,t){return a+t.amt},0),hs=activeHabits(),el=iso(new Date())<first?0:iso(new Date())>last2?dim:+iso(new Date()).slice(8),hn=0;
  for(i=0;i<off;i++)heat+='<span style="background:none"></span>';
  for(i=1;i<=dim;i++){var d=m+'-'+(i<10?'0':'')+i,tl=dayTasks(d);tk+=tl.length;dn+=pdn(tl);hs.forEach(function(x){if((S.habitLogs[x.id]||{})[d])hn++});
@@ -1055,7 +1140,7 @@ V.month=function(){
  for(i=0;i<off;i++)cal+='<span class="cc"></span>';
  for(i=1;i<=dim;i++){var d2=m+'-'+(i<10?'0':'')+i,inwk=d2>=wk0&&d2<=addDays(wk0,6),hasEv=evm.some(function(x){return x.date===d2}),hasT=dayTasks(d2).length>0;
   cal+='<button class="cc'+(d2===td0?' now':inwk?' wkd':'')+'" data-a="goday" data-d="'+d2+'" aria-label="'+fmt(d2,{weekday:'long',day:'numeric',month:'long'})+(hasEv?', has an event':'')+'"><b>'+i+'</b><i class="'+(hasEv?'e':hasT?'t':'')+'"></i></button>'}
- h+='<div class="calh"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div><div class="calg">'+cal+'</div><div class="callg"><span><b class="e"></b>event</span><span><b class="t"></b>task planned</span><span><b class="w"></b>this week</span></div>';
+ h+='<div class="calh">'+wkL().split('').map(function(x){return '<span>'+x+'</span>'}).join('')+'</div><div class="calg">'+cal+'</div><div class="callg"><span><b class="e"></b>event</span><span><b class="t"></b>task planned</span><span><b class="w"></b>this week</span></div>';
  h+='<div class="m2"><div class="mt1"><div class="lab">THEME</div><div>'+(P.theme?esc(P.theme):'<span class="mute">Not set</span>')+'</div></div><div class="mt1 g"><div class="lab">LEFT TO SPEND</div><div class="mv">'+(S.income[m]?inr((S.income[m]||0)-(S.fixed[m]||0)-(S.sgoal[m]||0)-spent):'<a href="#finances" class="mute">Set income</a>')+'</div></div></div>';
  h+='<div class="lab2">DATES THAT MATTER</div>'+(evm.length?evm.slice(0,8).map(function(x){return '<div class="lrow dm"><span class="mute" style="width:58px;flex:none">'+fmt(x.date,{day:'numeric',weekday:'short'})+'</span><span class="t">'+esc(x.text)+(x.tm?', '+esc(x.tm):'')+'</span><span class="sy" aria-hidden="true">\u25cb</span></div>'}).join(''):'<p class="mute" style="margin:0 0 8px">No events yet. On Today, type <b>o dentist 4pm</b>.</p>');
  h+='<details class="tuck"><summary>Plan the month: theme and top 3</summary><div class="tile"><h3>Theme</h3>'+inp('theme','e.g. Steady and strong')+'<h3 style="margin-top:16px">Top 3 priorities</h3>'+inp('p1','1.')+inp('p2','2.')+inp('p3','3.')+'</div></details><details class="tuck"><summary>Numbers, objectives and review</summary>';
@@ -1154,7 +1239,7 @@ function pGoalPage(i){var g=S.goals[i]||null,ms=g?(g.ms||[]):[],pj=g?(g.projects
  h+='<div class="ph">Linked</div>'+(L.tac.length||L.hab.length?L.tac.map(function(x){return '<div class="pl">Sprint '+(x[2]+1)+' tactic · '+esc(x[0].text)+'</div>'}).join('')+L.hab.map(function(x){return '<div class="pl">Habit · '+esc(x.name)+'</div>'}).join(''):'<div class="pl"></div><div class="pl"></div>')
  +'<div class="pl"><span class="mute">Daily tasks done</span>&nbsp;<b>'+(g?p.done+' of '+p.total:'')+'</b></div><div class="ph">Notes</div><div class="pl"></div><div class="pl"></div><div class="pl"></div>';
  return h}
-function pSprintWeek(n,w){var sp=getSp(n),ws=addDays(sp.start,w*7),days=[0,1,2,3,4,5,6].map(function(i){return addDays(ws,i)}),lbl=days.map(function(x,i){return 'MTWTFSS'[i]+' '+pd(x).getDate()}),wk=spWeek(sp,w),wd=sp.weeks[w]||{},hs=activeHabits(),rows,k;
+function pSprintWeek(n,w){var sp=getSp(n),ws=addDays(sp.start,w*7),days=[0,1,2,3,4,5,6].map(function(i){return addDays(ws,i)}),lbl=days.map(function(x,i){return wkL()[i]+' '+pd(x).getDate()}),wk=spWeek(sp,w),wd=sp.weeks[w]||{},hs=activeHabits(),rows,k;
  var h='<div class="pt">Aarambh 2027 · Sprint '+(n+1)+'</div><h2>Week '+(w+1)+' of 12</h2><p class="mute">'+fmt(ws,{day:'numeric',month:'short'})+' to '+fmt(days[6],{day:'numeric',month:'short'})+'</p>'
  +'<div class="ph">This week’s focus</div>'+(wd.focus?'<p style="margin:4px 0">'+esc(wd.focus)+'</p>':'<div class="pl"></div>')
  +'<div class="ph">Top 3 this week</div>'+[1,2,3].map(function(){return '<div class="pl"><span class="bx"></span></div>'}).join('');
@@ -1262,7 +1347,7 @@ function cl(o){return JSON.parse(JSON.stringify(o))}
 function mo(d){return String(d||'0000-00').slice(0,7)}
 function shardMap(St){
  var M={},g=function(n){return M[n]=M[n]||{}},core={};
- ['habits','xName','income','budget','fin','fixed','sgoal','sp','year','mplan','wplan','goals','medT'].forEach(function(k){core[k]=St[k]});M.core=core;
+ ['habits','xName','income','budget','fin','fixed','sgoal','sp','year','mplan','wplan','wrev','wkStart','goals','medT'].forEach(function(k){core[k]=St[k]});M.core=core;
  [['tasks','t'],['tx','x'],['journal','j']].forEach(function(p){(St[p[0]]||[]).forEach(function(t){var s=g(p[1]+'-'+mo(t.date));(s.list=s.list||[]).push(t)})});
  Object.keys(St.med||{}).forEach(function(d){(g('d-'+mo(d)).med=g('d-'+mo(d)).med||{})[d]=St.med[d]});
  Object.keys(St.day||{}).forEach(function(d){(g('d-'+mo(d)).day=g('d-'+mo(d)).day||{})[d]=St.day[d]});
@@ -1402,8 +1487,27 @@ document.addEventListener('click',async function(e){
 document.addEventListener('visibilitychange',function(){if(document.hidden)hiddenAt=Date.now();else{if(getPin()&&!locked&&Date.now()-hiddenAt>300000)showLock();syncPull()}});
 document.addEventListener('focusout',function(){if(sync.stale){sync.stale=false;setTimeout(function(){if(!typing())render()},400)}});
 syncInit();showLock();
+var WRV=[['spr','Check your sprint score and tactics'],['open','Move or drop what you did not finish'],['hab','Look over habits and MEDSRF'],['mon','Glance at the week\u2019s spending'],['win','Write your wins and challenges'],['nxt','Choose next week\u2019s top 3'],['adj','Adjust tactics for next week']];
+function weekReviewHtml(ws,W,wk,hn,mn,today,sc,ss){S.wrev=S.wrev||{};var R=S.wrev[wkKey(ws)]||{},c=R.c||{},nW=(S.wplan&&S.wplan[wkKey(addDays(ws,7))])||{},
+ carry=S.tasks.filter(function(t){return !t.done&&!t.dropped&&!t.k&&t.date<ws&&t.date>=addDays(ws,-21)}).length,
+ open=wk.filter(function(t){return !t.done&&t.date<today}).length+carry,
+ nx=[nW.p1,nW.p2,nW.p3].filter(function(x){return x&&String(x).trim()}).length,
+ H={spr:[sc==null?'No sprint score this week yet':'Score '+sc+'%. Aim for 85%.','<a href="#sprint">12 Weeks</a>'],
+  open:[open?open+' still open':'Nothing left open',''],
+  hab:[hn+' habit ticks and '+mn+' MEDSRF ticks this week',''],
+  mon:['See what you spent against your plan','<a href="#finances">Money</a>'],
+  win:[(W.wins||W.chal)?'Written':'Not written yet. Find it under Habits, MEDSRF and weekly review.',''],
+  nxt:[nx+' of 3 set for next week','<button class="lnk" data-a="wk" data-n="7">Next week</button>'],
+  adj:[ss&&ss.tactics.length?'Keep, change or drop a tactic':'No tactics in this sprint yet','<a href="#sprint">12 Weeks</a>']},
+ n=WRV.filter(function(r){return c[r[0]]}).length;
+ return '<details class="tuck" data-tk="wrev"'+(yOpen.tk_wrev?' open':'')+'><summary><span>Weekly review</span><span class="mute" style="margin-left:auto" id="rvn">'+n+' of '+WRV.length+'</span></summary><div class="tile rvl" style="margin-top:6px">'+WRV.map(function(r){var on=!!c[r[0]];
+  return '<div class="rvi'+(on?' on':'')+'"><button type="button" class="rvc" data-wrv="'+r[0]+'" aria-pressed="'+on+'" aria-label="'+esc(r[1])+'">'+(on?'\u2713':'')+'</button><div class="rvt"><b>'+esc(r[1])+'</b><small>'+H[r[0]][0]+'</small></div>'+(H[r[0]][1]?'<span class="rvl2">'+H[r[0]][1]+'</span>':'')+'</div>'}).join('')+'<p class="mute" style="margin:10px 0 0;font-size:12.5px">Tick each step when you have done it. Your ticks are saved for this week only.</p></div></details>'}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-wrv]');if(!b)return;var id=b.dataset.wrv,k=wkKey(weekStart(date));S.wrev=S.wrev||{};var R=S.wrev[k]=S.wrev[k]||{c:{}};R.c=R.c||{};
+ if(R.c[id])delete R.c[id];else R.c[id]=1;save();
+ var on=!!R.c[id],row=b.closest('.rvi');row.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.textContent=on?'\u2713':'';
+ var n=WRV.filter(function(r){return R.c[r[0]]}).length,el=document.getElementById('rvn');if(el)el.textContent=n+' of '+WRV.length;if(on&&n===WRV.length)toast('Weekly review done')});
 V.week=function(){
- S.wplan=S.wplan||{};var ws=weekStart(date),W=S.wplan[ws]=S.wplan[ws]||{},today=iso(new Date()),i,
+ S.wplan=S.wplan||{};var ws=weekStart(date),wkk=wkKey(ws),W=S.wplan[wkk]=S.wplan[wkk]||{},today=iso(new Date()),i,
  days=[0,1,2,3,4,5,6].map(function(k){return addDays(ws,k)}),wk=weekTasks(date).sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:a.tier-b.tier}),hs=activeHabits(),L=MN(),
  inp=function(k,ph){return '<input type="text" data-w="'+k+'" style="width:100%;margin-bottom:8px" placeholder="'+ph+'" value="'+esc(W[k]||'')+'">'},
  ta=function(k,ph){return '<textarea data-w="'+k+'" placeholder="'+ph+'">'+esc(W[k]||'')+'</textarea>'},
@@ -1418,6 +1522,7 @@ V.week=function(){
  h+='<div class="whero"><div class="wn">'+(hero==null?'\u2013':hero+'<small>%</small>')+'</div><div class="wr"><div class="mute">'+(sc!=null?'sprint score this week \u00b7 aim for 85%':wk.length?'tasks done this week \u00b7 aim for 85%':'Plan tasks or add sprint tactics')+'</div><div class="hbar"><i style="width:'+(hero||0)+'%"></i><b style="left:85%"></b></div></div></div>';
  if(ss&&ss.tactics.length){h+='<div class="lab2">TACTICS</div>'+ss.tactics.map(function(t){var m='';for(var q=0;q<7;q++){var dq=addDays(ws,q);m+='<i class="'+(tOn(ss,t,dq)?'on':dq>today?'f':'')+'"></i>'}return '<div class="tac"><div class="tr"><span>'+esc(t.text)+'</span><span class="mute">'+tWeek(ss,t)+'</span></div><div class="tm">'+m+'</div></div>'}).join('')}
  else h+='<a class="tlk" href="#sprint">'+(ss?'Add tactics to your sprint':'Set up your 12-week sprint')+' \u203a</a>';
+ h+=weekReviewHtml(ws,W,wk,hn,mn,today,sc,ss);
  h+='<details class="tuck"><summary>Numbers this week</summary>';
  h+=swp('wk',[['Tasks',cellh(pdn(wk)+'/'+wk.length,'Tasks done')+cellh(wk.length?pct(pdn(wk),wk.length)+'%':'–','Execution')],['Habits · MEDSRF',cellh(hs.length&&el?Math.round(hn/(hs.length*el)*100)+'%':'–','Habits')+cellh(el&&mn?Math.round(mn/(7*el)*100)+'%':'–','MEDSRF')],['Sprint',cellh(sc==null?'–':sc+'%','Sprint score')]]);
  h+='</details><details class="tuck"><summary>Plan this week: intention and top 3</summary>';
@@ -1429,8 +1534,8 @@ V.week=function(){
  wk.forEach(function(t){var g=S.goals.find(function(x){return x.id===t.goal});if(g)dom[g.domain]=(dom[g.domain]||0)+1;else none++});
  h+='<div class="bento"><div class="tile"><h3>Goal-linked activities</h3>'+(gl.length?gl.map(function(g){var l=wk.filter(function(t){return t.goal===g.id});return '<div style="padding:6px 0"><div class="row"><span style="flex:1">'+esc(g.name)+'</span><span class="mute">'+pdn(l)+' of '+l.length+'</span></div>'+bar(pct(pdn(l),l.length))+'</div>'}).join(''):'<p class="empty">No tasks linked to a goal yet.</p>')+'</div>'
  +'<div class="tile"><h3>Time allocation</h3>'+(wk.length?Object.keys(dom).sort().map(function(d){return '<div style="padding:6px 0"><div class="row"><span style="flex:1">'+d+'</span><span class="mute">'+dom[d]+' tasks · '+Math.round(dom[d]/wk.length*100)+'%</span></div>'+bar(pct(dom[d],wk.length))+'</div>'}).join('')+(none?'<div style="padding:6px 0"><div class="row"><span style="flex:1">No goal</span><span class="mute">'+none+' tasks · '+Math.round(none/wk.length*100)+'%</span></div>'+bar(pct(none,wk.length))+'</div>':''):'<p class="empty">Appears once tasks are planned.</p>')+'<p class="mute" style="margin:6px 0 0">Share of this week’s tasks by life area.</p></div></div>';
- h+='</details><details class="tuck"><summary>Habits, MEDSRF and weekly review</summary>';h+='<h3>Habits</h3><div class="tile">'+(hs.length?hs.map(function(x){var n=0,c='';days.forEach(function(d,k){var on=(S.habitLogs[x.id]||{})[d];if(on)n++;c+='<button class="dc'+(on?' on':'')+'" data-a="hlog" data-id="'+x.id+'" data-d="'+d+'" aria-label="'+esc(x.name)+' '+fmt(d,{weekday:'long'})+'">'+'MTWTFSS'[k]+'</button>'});return row(esc(x.name),n+' of 7',c)}).join(''):'<p class="empty">No habits yet.</p>')+'</div>';
- h+='<h3>MEDSRF</h3><div class="tile">'+MK.map(function(k,j){var n=0,c='';days.forEach(function(d,q){var on=medOn(d,k);if(on)n++;c+='<button class="dc'+(on?' on':'')+'" data-a="wmed" data-d="'+d+'" data-k="'+k+'" aria-label="'+esc(L[j])+' '+fmt(d,{weekday:'long'})+'">'+'MTWTFSS'[q]+'</button>'});return row(k+' '+esc(L[j]),n+' of 7',c)}).join('')+'</div>';
+ h+='</details><details class="tuck"><summary>Habits, MEDSRF and weekly review</summary>';h+='<h3>Habits</h3><div class="tile">'+(hs.length?hs.map(function(x){var n=0,c='';days.forEach(function(d,k){var on=(S.habitLogs[x.id]||{})[d];if(on)n++;c+='<button class="dc'+(on?' on':'')+'" data-a="hlog" data-id="'+x.id+'" data-d="'+d+'" aria-label="'+esc(x.name)+' '+fmt(d,{weekday:'long'})+'">'+wkL()[k]+'</button>'});return row(esc(x.name),n+' of 7',c)}).join(''):'<p class="empty">No habits yet.</p>')+'</div>';
+ h+='<h3>MEDSRF</h3><div class="tile">'+MK.map(function(k,j){var n=0,c='';days.forEach(function(d,q){var on=medOn(d,k);if(on)n++;c+='<button class="dc'+(on?' on':'')+'" data-a="wmed" data-d="'+d+'" data-k="'+k+'" aria-label="'+esc(L[j])+' '+fmt(d,{weekday:'long'})+'">'+wkL()[q]+'</button>'});return row(k+' '+esc(L[j]),n+' of 7',c)}).join('')+'</div>';
  h+='<div class="bento"><div class="tile"><h3>Appointments</h3>'+ta('appts','Meetings, calls, events')+'</div><div class="tile"><h3>Commitments</h3>'+ta('commit','Personal and professional')+'</div><div class="tile"><h3>Wins</h3>'+ta('wins','')+'</div><div class="tile"><h3>Challenges</h3>'+ta('chal','')+'</div></div>';
  return h+rangeLog(days[0],days[6],'Events and notes this week')+'<h3>Weekly reflection</h3><textarea data-w="reflect" placeholder="What did this week teach me?">'+esc(W.reflect||'')+'</textarea></details>'};
 var gSort='created';
@@ -1468,7 +1573,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-a="w
   else if(a==='mstog')g.ms[n].done=!g.ms[n].done;else g.ms.splice(n,1)}
  var sy=scrollY;save();render();scrollTo(0,sy)});
 document.addEventListener('change',function(e){var t=e.target;
- if(t.dataset.w){S.wplan=S.wplan||{};var ws=weekStart(date),W=S.wplan[ws]=S.wplan[ws]||{};W[t.dataset.w]=t.value;save();toast('Saved')}
+ if(t.dataset.w){S.wplan=S.wplan||{};var ws=weekStart(date),wkk=wkKey(ws),W=S.wplan[wkk]=S.wplan[wkk]||{};W[t.dataset.w]=t.value;save();toast('Saved')}
  else if(t.dataset.gf){var g=S.goals.find(function(x){return x.id===t.dataset.id});g[t.dataset.gf]=t.value;save();toast('Saved')}});
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.dataset&&String(e.target.dataset.enter).indexOf('ms-')===0){var b=document.querySelector('[data-a="msadd"][data-id="'+e.target.dataset.enter.slice(3)+'"]');if(b)b.click()}});
 var pjOpen={};
@@ -1578,7 +1683,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-jch]
 document.addEventListener('keydown',function(e){if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||''))&&!document.getElementById('lock')){e.preventDefault();location.hash='#search'}});
 var GROUPS=[['today','Today',[['today','Today'],['overview','Overview'],['plan','Planning'],['close','Close the day']]],['plan','Plan',[['daily','Day'],['week','Week'],['month','Month'],['sprint','12 Weeks'],['year','Year']]],['track','Track',[['habits','Habits'],['medsrf','MEDSRF'],['journal','Journal']]],['more','More',[['more','Menu'],['analytics','How it\u2019s going'],['search','Search'],['goals','Goals'],['year','My Year'],['finances','Money'],['print','Print'],['settings','Settings']]]],last={},qTab='task',qWhen='today';
 var IC={today:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',plan:'<path d="M4 6h16M4 12h16M4 18h10"/>',track:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',more:'<circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>'};
-function curGroup(){return GROUPS.filter(function(g){return g[2].some(function(x){return x[0]===view})})[0]||GROUPS[0]}
+function curGroup(){if(view==='scorecard')return GROUPS[1];return GROUPS.filter(function(g){return g[2].some(function(x){return x[0]===view})})[0]||GROUPS[0]}
 function navLink(g){var cur=g===curGroup()&&!(view==='search'&&g[0]==='more'),first=g[0]==='today'||g[0]==='more';
  return '<a href="#'+(cur?view:(first?g[2][0][0]:(last[g[0]]||g[2][0][0])))+'" class="ni'+(cur?' on':'')+(g[0]==='today'?' ctr':'')+'"'+(cur?' aria-current="page"':'')+'><svg class="ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+IC[g[0]]+'</svg><span>'+g[1]+'</span></a>'}
 var smOpen=null;
@@ -1671,7 +1776,7 @@ function sprintBar(today){var c=curSp(today),w,o='',lab,rt,cur=null;
  if(c){cur=spWeek(c.sp,c.wi).sc;for(w=0;w<12;w++)o+='<i class="'+(w<c.wi?'p':w===c.wi?'n':'')+'"></i>';lab='Sprint '+(c.n+1)+' · Week '+(c.wi+1)+' of 12';rt=cur==null?'Add tactics':'<b>'+cur+'%</b> · aim 85%'}
  else{var nx=null,i;for(i=0;i<4;i++){var s=getSp(i);if(s.start>today){nx=[i,s];break}}for(w=0;w<12;w++)o+='<i></i>';lab=nx?'Sprint '+(nx[0]+1)+' starts '+fmt(nx[1].start,{weekday:'short',day:'numeric',month:'short'}):'12-week sprint';rt='Set tactics'}
  return {lab:lab,html:'<a class="spb" href="#sprint" data-a="sn" data-n="'+(c?c.n:0)+'" aria-label="'+esc(lab)+'. Open the sprint page"><span class="segs" role="img" aria-label="Sprint weeks">'+o+'</span><span class="rt">'+rt+'</span></a>'}}
-function weekStrip(today,wsx){var ws=wsx||weekStart(today),o='',i,d,L=['M','T','W','T','F','S','S'];
+function weekStrip(today,wsx){var ws=wsx||weekStart(today),o='',i,d,L=wkL().split('');
  for(i=0;i<7;i++){d=addDays(ws,i);var cls=d===today?'now':d<today?'past':'fut';
   o+='<button class="wd '+cls+'" data-a="wkday" data-d="'+d+'" aria-label="'+fmt(d,{weekday:'long',day:'numeric',month:'long'})+'"'+(d===today?' aria-current="date"':'')+'><span>'+L[i]+'</span><i>'+pd(d).getDate()+'</i></button>'}
  return '<div class="wstrip">'+o+'</div>'}
@@ -1711,7 +1816,7 @@ var REG=[['0','Discovery and architecture','Done',100,'Single-file app, data mod
 KNOWN=['PDF and JPG downloads, web fonts and real cloud sync could not be tested in the build environment.','The PIN is a convenience lock on top of your claude.ai sign-in, not a replacement for it.','No push notifications or calendar sync. The spec asks for these to wait for later phases.','Streak and score maths are tested on synthetic data; check them against a week of your own ticks.'];
 function regHtml(){var tot=Math.round(REG.reduce(function(a,r){return a+r[3]},0)/REG.length);
  return '<div class="tile" style="margin-top:14px"><h3>Development register</h3><p class="mute">Updated 25 Dec 2026. Overall about '+tot+'%, an effort-weighted estimate. Phase 9 is open until it has been used on real devices.</p>'+REG.map(function(r){return '<div style="padding:6px 0"><div class="row"><b style="width:18px">'+r[0]+'</b><span style="flex:1">'+r[1]+'</span><span class="mute">'+r[2]+' · '+r[3]+'%</span></div>'+bar(r[3])+'<div class="mute" style="font-size:12px">'+r[4]+'</div></div>'}).join('')+'<div class="pt" style="margin-top:12px">Known limits</div>'+KNOWN.map(function(k){return '<div class="pl">'+k+'</div>'}).join('')+'</div>'}
-V.settings=function(){var lk=getLook();return head('Settings','Look, sync, security and backup.')+'<div class="tile"><h3>Appearance</h3><p class="mute" style="margin:0 0 10px">Auto uses warm paper by day and a quiet night look from 6 pm to 6 am.</p><div class="pills">'+[['auto','Auto'],['day','Day'],['night','Night']].map(function(o){return '<button class="pill'+(lk===o[0]?' on':'')+'" data-a="look" data-k="'+o[0]+'">'+o[1]+'</button>'}).join('')+'</div></div><div style="height:14px"></div>'+(sbCfg()||!(window.claude&&claude.use)?sbUi():'<div class="tile"><h3>Cloud sync</h3><p class="mute">Keeps your data the same on every device you sign in to.</p><button data-a="sync" id="syncst">'+syncLabel()+'</button></div>'+sbUi())+secUi()+'<div class="tile" style="margin-top:14px"><h3>Backup &amp; restore</h3><p class="mute">Copy this text to back up. Paste a backup below and restore it to replace current data.</p><textarea readonly id="exp" style="min-height:90px">'+esc(JSON.stringify(S))+'</textarea><textarea id="imp" placeholder="Paste backup here" style="margin-top:8px"></textarea><div class="row" style="margin-top:8px"><button data-a="import">Restore backup</button></div></div>'+regHtml()};
+V.settings=function(){var lk=getLook();return head('Settings','Look, sync, security and backup.')+'<div class="tile"><h3>Appearance</h3><p class="mute" style="margin:0 0 10px">Auto uses warm paper by day and a quiet night look from 6 pm to 6 am.</p><div class="pills">'+[['auto','Auto'],['day','Day'],['night','Night']].map(function(o){return '<button class="pill'+(lk===o[0]?' on':'')+'" data-a="look" data-k="'+o[0]+'">'+o[1]+'</button>'}).join('')+'</div></div><div class="tile" style="margin-top:14px"><h3>Week starts on</h3><p class="mute" style="margin:0 0 10px">Weeks, the month grid and your 12-week sprints follow this. Your plans and ticks are kept when you switch.</p><div class="pills">'+[['mon','Monday'],['sun','Sunday']].map(function(o){return '<button class="pill'+((S.wkStart==='sun'?'sun':'mon')===o[0]?' on':'')+'" data-a="wkstart" data-k="'+o[0]+'" aria-pressed="'+((S.wkStart==='sun'?'sun':'mon')===o[0])+'">'+o[1]+'</button>'}).join('')+'</div></div><div style="height:14px"></div>'+(sbCfg()||!(window.claude&&claude.use)?sbUi():'<div class="tile"><h3>Cloud sync</h3><p class="mute">Keeps your data the same on every device you sign in to.</p><button data-a="sync" id="syncst">'+syncLabel()+'</button></div>'+sbUi())+secUi()+'<div class="tile" style="margin-top:14px"><h3>Backup &amp; restore</h3><p class="mute">Copy this text to back up. Paste a backup below and restore it to replace current data.</p><textarea readonly id="exp" style="min-height:90px">'+esc(JSON.stringify(S))+'</textarea><textarea id="imp" placeholder="Paste backup here" style="margin-top:8px"></textarea><div class="row" style="margin-top:8px"><button data-a="import">Restore backup</button></div></div>'+regHtml()};
 function qsOpen(t){
  if(t)qTab=t;var el=document.getElementById('qs');if(!el){el=document.createElement('div');el.id='qs';document.body.appendChild(el)}
  var today=iso(new Date()),hs=liveHabits(today),h='<div class="qsb" data-q="close"></div><div class="qsh" role="dialog" aria-label="Quick add"><div class="row" style="justify-content:space-between"><div class="pills">'+[['task','Task'],['exp','Expense'],['note','Note'],['habit','Tick']].map(function(x){return '<button class="pill'+(x[0]===qTab?' on':'')+'" data-q="tab:'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><button class="lnk" data-q="close" aria-label="Close">✕</button></div><div style="margin-top:14px">';
@@ -1764,7 +1869,7 @@ function render(){if(inR){qR=true;return}inR=true;try{render0()}finally{inR=fals
 function render0(){
  document.getElementById('nav').innerHTML='<h1>Aarambh</h1><small>2027<br>Your life. Your direction.<br>Your system.</small><i class="ni-i"></i>'+navLink(GROUPS[0])+navLink(GROUPS[1])+'<button class="qab" data-a="qadd" aria-label="Quick add"><b>+</b><span>Quick add</span></button>'+navLink(GROUPS[2])+navLink(GROUPS[3])+'<a href="#search" class="ni nsr'+(view==='search'?' on':'')+'" aria-label="Search"><svg class="ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search</span></a>';
  var cg=curGroup();last[cg[0]]=view;
- var sub=cg[0]==='more'?'':(cg[0]==='today'?(view==='today'||view==='close'?'':'<div class="pills noprint" style="margin-bottom:14px"><a class="pill" href="#today">‹ Today</a></div>'):cg[2].length>1?'<div class="seg noprint" id="seg"><i class="seg-i"></i>'+cg[2].map(function(x){return '<a class="seg-a'+(x[0]===view?' on':'')+'" href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+'</div>':'');
+ var sub=view==='scorecard'?'<div class="pills noprint" style="margin-bottom:14px"><a class="pill" href="#sprint">\u2039 12 Weeks</a></div>':cg[0]==='more'?'':(cg[0]==='today'?(view==='today'||view==='close'?'':'<div class="pills noprint" style="margin-bottom:14px"><a class="pill" href="#today">‹ Today</a></div>'):cg[2].length>1?'<div class="seg noprint" id="seg"><i class="seg-i"></i>'+cg[2].map(function(x){return '<a class="seg-a'+(x[0]===view?' on':'')+'" href="#'+x[0]+'">'+x[1]+'</a>'}).join('')+'</div>':'');
  var body=sub+zoomHtml()+'<div class="sbody">'+(cg[0]==='today'&&view!=='today'&&view!=='close'?SRCH:'')+((sync.state==='connecting'&&!sync.first&&!hasData())?skelHtml():(V[view]||V.today)())+'</div>';
  if(saveFail)body='<p class="red">Your browser blocked saving. Changes will be lost on reload. Use Backup &amp; restore in Settings to copy your data.</p>'+body;
  body=syncBanner()+body;var dc='';if(noSlide){noSlide=false}else if(prevView&&prevView!==view){if(prevGroup===cg[0]){var vi=cg[2].map(function(x){return x[0]}),dd2=vi.indexOf(view)-vi.indexOf(prevView);dc=dd2>0?'sl-r':'sl-l'}else{var gi=GROUPS.map(function(x){return x[0]});dc=gi.indexOf(cg[0])>gi.indexOf(prevGroup)?'sl-r':'sl-l'}}prevView=view;prevGroup=cg[0];document.getElementById('app').innerHTML=grpLabel(cg)+'<section class="'+dc+'">'+body+'</section>';segSetup(cg[0]);navSetup(cg[0]);a11yFix();var ap=document.getElementById('app');ap.classList.toggle('enter',!!dc);motionPass(!!dc)}
@@ -1820,7 +1925,7 @@ document.addEventListener('keydown',function(e){if(e.key!=='Enter')return;var k=
  var m={1:'[data-t="1"]',3:'[data-t="3"]',5:'[data-t="5"]',goal:'[data-a="addgoal"]',habit:'[data-a="addhabit"]',exp:'[data-a="addexp"]'};
  var btn=document.querySelector(m[k]);if(btn)btn.click()});
 var lastTog=null,editId=null,sn=null,sw=null;
-function spDef(n){return addDays('2027-01-04',n*91)}
+function spDef(n){return addDays(weekStart('2027-01-04'),n*91)}
 function getSp(n){var s=S.sp[n]=S.sp[n]||{};s.start=s.start||spDef(n);s.goals=s.goals||[];s.tactics=s.tactics||[];s.checks=s.checks||{};s.weeks=s.weeks||{};return s}
 function spWeek(sp,w){var ws=addDays(sp.start,w*7),pl=0,dn=0;sp.tactics.forEach(function(t){if(addDays(ws,6)<t.from)return;var n=0;for(var i=0;i<7;i++)if(tOn(sp,t,addDays(ws,i)))n++;pl+=t.per;dn+=Math.min(n,t.per)});return{ws:ws,pl:pl,dn:dn,sc:pl?Math.round(dn/pl*100):null}}
 function cyclePlan(sp,n){var kr=sp.krs=sp.krs||[],gl=S.goals.filter(function(g){return g.cycle===String(n)});
@@ -1834,6 +1939,37 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-a="k
  if(b.dataset.a==='kradd'){var t=document.getElementById('kr-t').value.trim(),g=+document.getElementById('kr-g').value;if(!t||!(g>0)){toast('Add a name and a target above zero');return}sp.krs.push({text:t,target:g,unit:document.getElementById('kr-u').value.trim(),cur:0});toast('Key result added')}
  else sp.krs.splice(+b.dataset.n,1);
  var sy=scrollY;save();render();scrollTo(0,sy)});
+V.scorecard=function(){
+ var today=iso(new Date()),i,k,st;
+ if(sn==null){sn=0;for(i=0;i<4;i++){st=getSp(i).start;if(today>=st&&today<=addDays(st,83))sn=i;else if(today>addDays(st,83)&&i<3)sn=i+1}}
+ var sp=getSp(sn),W=[],cw=Math.floor((pd(today)-pd(sp.start))/6048e5),dn=0,pl=0,hit=0,cnt=0,best=null,end=addDays(sp.start,83),h='';
+ for(i=0;i<12;i++){var w=spWeek(sp,i);W.push(w);if(w.ws<=today){dn+=w.dn;pl+=w.pl;if(w.sc!=null){cnt++;if(w.sc>=85)hit++;if(!best||w.sc>best.sc)best={k:i,sc:w.sc}}}}
+ h+=head('12-week scorecard','Tactic check-ins for every week of the sprint. Aim for 85%.');
+ h+='<div class="pills">'+[0,1,2,3].map(function(n){return '<button class="pill'+(n===sn?' on':'')+'" data-a="sn" data-n="'+n+'">Sprint '+(n+1)+'</button>'}).join('')+'</div>';
+ h+='<div class="pmt sp-t" style="margin-top:12px">'+(sp.theme?esc(sp.theme):'Sprint '+(sn+1))+'</div><div class="pms" style="text-align:left">'+fmt(sp.start,{day:'numeric',month:'short'})+' to '+fmt(end,{day:'numeric',month:'short',year:'numeric'})+' \u00b7 '+(today<sp.start?'not started':today>end?'finished':'week '+(cw+1)+' of 12')+'</div>';
+ h+='<div class="grid" style="margin-top:14px"><div class="cell">'+ring(pct(dn,pl),'Sprint score so far')+'<div class="mute">Sprint score so far</div></div><div class="cell"><div class="big">'+(cnt?hit+' of '+cnt:'\u2013')+'</div><div class="mute">weeks at 85% or more</div><div class="big" style="margin-top:10px;font-size:22px">'+(best?'Week '+(best.k+1)+' \u00b7 '+best.sc+'%':'\u2013')+'</div><div class="mute">best week</div></div></div>';
+ if(!sp.tactics.length){h+='<p class="empty" style="margin-top:14px">No tactics in this sprint yet. Add them on <a href="#sprint" class="red">12 Weeks</a>, then tick them each day and this page fills in.</p>'}
+ else{
+  h+='<div class="scw" tabindex="0" role="region" aria-label="Scorecard table, scroll sideways for all 12 weeks"><table class="sct"><thead><tr><th class="sc0">Tactic</th>'+W.map(function(w,k){return '<th class="'+(k===cw?'now':'')+'"><button type="button" class="scb" data-a="scgo" data-n="'+k+'" aria-label="Open week '+(k+1)+'">'+(k+1)+'</button></th>'}).join('')+'<th class="tot">Total</th></tr></thead><tbody>';
+  sp.tactics.forEach(function(t){var tot=0,pln=0,cells='';
+   for(k=0;k<12;k++){var ws=W[k].ws,we=addDays(ws,6);
+    if(we<t.from){cells+='<td><i class="z" style="opacity:.3">\u00b7</i></td>';continue}
+    if(ws>today){cells+='<td class="f"><i class="z">&nbsp;</i></td>';continue}
+    var n=0,d;for(d=0;d<7;d++)if(tOn(sp,t,addDays(ws,d)))n++;
+    tot+=Math.min(n,t.per);pln+=t.per;cells+='<td'+(k===cw?' class="now"':'')+'><i class="'+(n>=t.per?'m':n>0?'p':'z')+'">'+n+'/'+t.per+'</i></td>'}
+   h+='<tr><th class="sc0">'+esc(t.text)+'<small>'+t.per+'\u00d7 a week</small></th>'+cells+'<td class="tot">'+(pln?Math.round(tot/pln*100)+'%':'\u2013')+'</td></tr>'});
+  h+='<tr class="scs"><th class="sc0">Weekly score</th>'+W.map(function(w,k){var on=w.sc!=null&&w.ws<=today;return '<td'+(k===cw?' class="now"':'')+'>'+(on?'<i class="'+(w.sc>=85?'m':'z')+'">'+w.sc+'%</i>':'<i class="z" style="opacity:.3">\u2013</i>')+'</td>'}).join('')+'<td class="tot">'+(pct(dn,pl)==null?'\u2013':pct(dn,pl)+'%')+'</td></tr></tbody></table></div>';
+  h+='<p class="mute" style="margin:8px 0 0;font-size:12.5px">Each box is days ticked out of days planned. Filled means met, tinted means partly, outlined means missed. Tap a week number to open it.</p>'}
+ var kr=sp.krs||[];
+ if(kr.length)h+='<h3>Key results</h3><div class="tile">'+kr.map(function(x){var p=x.target?Math.min(100,Math.round((x.cur||0)/x.target*100)):0;return '<div style="padding:6px 0"><div class="row"><span style="flex:1">'+esc(x.text)+'</span><span class="mute">'+(x.cur||0)+' of '+x.target+(x.unit?' '+esc(x.unit):'')+'</span></div>'+bar(p)+'</div>'}).join('')+'</div>';
+ var ms=[];for(k=0;k<12;k++){var wd=sp.weeks[k]||{};if(wd.focus||wd.milestone)ms.push([k,wd])}
+ h+='<h3>Weekly focus and milestones</h3>'+(ms.length?ms.map(function(m){return '<div class="lrow dm"><span class="t"><b>Week '+(m[0]+1)+'</b> '+(m[1].milestone?esc(m[1].milestone):'')+(m[1].focus?'<br><span class="mute">Focus: '+esc(m[1].focus)+'</span>':'')+'</span></div>'}).join(''):'<p class="mute">Nothing written yet. Add a focus and milestone for each week on the <a href="#sprint" class="red">12 Weeks</a> page.</p>');
+ return h};
+document.addEventListener('click',function(e){var b=e.target.closest('[data-a="scgo"]');if(!b)return;sw=+b.dataset.n;location.hash='#sprint'});
+document.addEventListener('click',function(e){var b=e.target.closest('[data-a="wkstart"]');if(!b)return;var nk=b.dataset.k==='sun'?'sun':'mon',cur=S.wkStart==='sun'?'sun':'mon';if(nk===cur)return;
+ var oldDay=cur==='sun'?0:1,dl=nk==='sun'?-1:1;
+ Object.keys(S.sp||{}).forEach(function(n){var q=S.sp[n];if(q&&q.start&&pd(q.start).getDay()===oldDay)q.start=addDays(q.start,dl)});
+ S.wkStart=nk;save();render();toast('Weeks now start on '+(nk==='sun'?'Sunday':'Monday'))});
 V.sprint=function(){
  var today=iso(new Date()),i,st;
  if(sn==null){sn=0;for(i=0;i<4;i++){st=getSp(i).start;if(today>=st&&today<=addDays(st,83))sn=i;else if(today>addDays(st,83)&&i<3)sn=i+1}}
@@ -1846,16 +1982,16 @@ V.sprint=function(){
  h+='<div class="pmt sp-t">'+(sp.theme?esc(sp.theme):'Sprint '+(sn+1))+'</div><div class="pms" style="text-align:left;margin-bottom:6px">'+(today<sp.start?'Starts '+fmt(sp.start,{weekday:'short',day:'numeric',month:'short'}):today>spEnd?'Finished':'Week '+(Math.min(11,Math.max(0,cw))+1)+' of 12')+' \u00b7 '+(tot==null?'no score yet':tot+'% so far')+' \u00b7 aim for 85%</div>';
  var bars=W.map(function(w,k){var on=w.sc!=null&&(w.ws<=today||w.dn>0),x=10+k*24,hh=on?Math.max(2,w.sc*.8):0;
   return '<rect data-a="sw" data-n="'+k+'" x="'+x+'" y="0" width="20" height="100" fill="transparent" style="cursor:pointer"/>'+(on?'<rect x="'+x+'" y="'+(90-hh)+'" width="20" height="'+hh+'" rx="4" fill="'+(w.sc>=85?'var(--red)':'rgba(255,255,255,.3)')+'" style="pointer-events:none"/>':'<circle cx="'+(x+10)+'" cy="88" r="2" fill="var(--line)" style="pointer-events:none"/>')+'<text x="'+(x+10)+'" y="106" text-anchor="middle" style="pointer-events:none'+(k===sw?';fill:var(--red)':'')+'">'+(k+1)+'</text>'}).join('');
- h+='<div class="schart"><div class="lab2" style="display:flex;justify-content:space-between"><span>WEEKLY SCORE</span><span>85% line</span></div><svg viewBox="0 0 298 112" width="100%" role="img" aria-label="Weekly score for the 12 weeks"><line x1="6" x2="292" y1="22" y2="22" stroke="var(--red)" stroke-dasharray="3 4" opacity=".6"/><text x="292" y="16" text-anchor="end">85% target</text>'+bars+'</svg><p class="mute" style="margin:6px 0 0">Tap a bar to open that week.</p></div>';
+ h+='<div class="schart"><div class="lab2" style="display:flex;justify-content:space-between"><span>WEEKLY SCORE</span><span>85% line</span></div><svg viewBox="0 0 298 112" width="100%" role="img" aria-label="Weekly score for the 12 weeks"><line x1="6" x2="292" y1="22" y2="22" stroke="var(--red)" stroke-dasharray="3 4" opacity=".6"/><text x="292" y="16" text-anchor="end">85% target</text>'+bars+'</svg><p class="mute" style="margin:6px 0 0">Tap a bar to open that week.</p><a class="tlk" href="#scorecard">Open the full 12-week scorecard \u203a</a></div>';
  h+='<div class="lab2">GOALS FOR THESE 12 WEEKS</div>'+(sp.goals.length?sp.goals.map(function(g){return '<div class="lrow dm"><span class="t">'+esc(g)+'</span></div>'}).join(''):'<p class="mute" style="margin:0">No goals yet. Add up to 3 below.</p>');
  h+='<h3>Week '+(sw+1)+' of 12 <span class="mute">'+fmt(wk.ws,{day:'numeric',month:'short'})+' to '+fmt(addDays(wk.ws,6),{day:'numeric',month:'short'})+'</span></h3><div class="pills">'+W.map(function(w,k){return '<button class="pill'+(k===sw?' on':'')+(k===cw?' now':'')+'" data-a="sw" data-n="'+k+'">'+(k+1)+'</button>'}).join('')+'</div>';
  h+='<div class="tile" style="margin-top:14px"><input type="text" data-g="focus" placeholder="This week’s focus" value="'+esc(wd.focus||'')+'" style="width:100%"><input type="text" data-g="milestone" placeholder="Milestone for this week" aria-label="Weekly milestone" value="'+esc(wd.milestone||'')+'" style="width:100%;margin-top:8px">';
- h+=sp.tactics.length?sp.tactics.map(function(t){var n=0,cells='';for(var d=0;d<7;d++){var dt=addDays(wk.ws,d),on=tOn(sp,t,dt);if(on)n++;cells+='<button class="dc'+(on?' on':'')+'" data-a="tchk" data-id="'+t.id+'" data-d="'+dt+'" aria-label="'+fmt(dt,{weekday:'long',day:'numeric',month:'long'})+'">'+'MTWTFSS'[d]+'</button>'}
+ h+=sp.tactics.length?sp.tactics.map(function(t){var n=0,cells='';for(var d=0;d<7;d++){var dt=addDays(wk.ws,d),on=tOn(sp,t,dt);if(on)n++;cells+='<button class="dc'+(on?' on':'')+'" data-a="tchk" data-id="'+t.id+'" data-d="'+dt+'" aria-label="'+fmt(dt,{weekday:'long',day:'numeric',month:'long'})+'">'+wkL()[d]+'</button>'}
   return '<div style="padding:14px 0 4px;border-bottom:1px solid var(--line)"><div class="row"><b style="flex:1">'+esc(t.text)+linkTag(t)+'</b><span class="mute">'+Math.min(n,t.per)+' of '+t.per+'</span><button class="lnk" data-a="delt" data-id="'+t.id+'" aria-label="Remove tactic">✕</button></div><div class="dcs">'+cells+'</div></div>'}).join(''):'<p class="empty">Add tactics above, then tick them off here.</p>';
  h+='<div class="row" style="margin-top:16px"><span class="mute">Weekly score</span><b>'+(wk.sc==null?'–':wk.dn+' of '+wk.pl+' = '+wk.sc+'%')+'</b></div><div style="position:relative">'+bar(wk.sc||0)+'<i style="position:absolute;left:85%;top:-5px;width:2px;height:16px;background:var(--fg);opacity:.7"></i></div><div class="mute" style="text-align:right">85% target</div>';
  h+='<p class="mute" style="margin:14px 0 4px">Wins</p><textarea data-g="wins">'+esc(wd.wins||'')+'</textarea><p class="mute" style="margin:12px 0 4px">Adjust for next week</p><textarea data-g="adjust">'+esc(wd.adjust||'')+'</textarea></div>';
  h+='<details class="tuck"><summary>Sprint dates and cycle plan</summary>';
- h+='<div class="grid" style="margin-top:16px"><div class="cell">'+ring(pct(dn,pl))+'<div class="mute">Sprint score so far</div></div><div class="cell"><div class="mute">Starts (Monday)</div><input type="date" data-g="start" value="'+sp.start+'" style="width:100%;margin:6px 0"><div class="mute">Ends '+fmt(end,{day:'numeric',month:'short',year:'numeric'})+'</div><div class="mute red">'+(today<sp.start?'Starts in '+Math.ceil((pd(sp.start)-pd(today))/864e5)+' days':cw>11?'Sprint finished':'Week '+(cw+1)+' of 12')+'</div></div></div>';
+ h+='<div class="grid" style="margin-top:16px"><div class="cell">'+ring(pct(dn,pl))+'<div class="mute">Sprint score so far</div></div><div class="cell"><div class="mute">Starts ('+(S.wkStart==='sun'?'Sunday':'Monday')+')</div><input type="date" data-g="start" value="'+sp.start+'" style="width:100%;margin:6px 0"><div class="mute">Ends '+fmt(end,{day:'numeric',month:'short',year:'numeric'})+'</div><div class="mute red">'+(today<sp.start?'Starts in '+Math.ceil((pd(sp.start)-pd(today))/864e5)+' days':cw>11?'Sprint finished':'Week '+(cw+1)+' of 12')+'</div></div></div>';
  h+=cyclePlan(sp,sn);
  h+='</details><details class="tuck"><summary>Goals and tactics: add or remove</summary>';
  h+='<div class="bento"><div class="tile"><h3>Sprint goals</h3>'+(sp.goals.length?sp.goals.map(function(g,k){return '<div class="task"><span class="t">'+esc(g)+'</span><button class="lnk" data-a="delg" data-n="'+k+'" aria-label="Remove goal">✕</button></div>'}).join(''):'<p class="mute">Add up to 3 goals for these 12 weeks.</p>')+(sp.goals.length<3?'<div class="row" style="margin-top:10px"><input type="text" id="gg" placeholder="A goal for this sprint" data-enter="gg"><button data-a="addg">Add</button></div>':'')+'</div>'
@@ -1887,7 +2023,7 @@ document.addEventListener('change',function(e){var t=e.target,g=t.dataset.g,x;
  if(!g)return;
  if(g==='income'||g==='fixed'||g==='sgoal'){({income:S.income,fixed:S.fixed,sgoal:S.sgoal})[g][month]=Math.max(0,+t.value||0);save();render()}
  else if(g==='budget'){var bb=S.budget[month]=S.budget[month]||{};bb[t.dataset.c]=Math.max(0,+t.value||0);save();render()}
- else if(g==='start'){if(!t.value)return;getSp(sn).start=weekStart(t.value);save();render();toast('Start set to that week’s Monday')}
+ else if(g==='start'){if(!t.value)return;getSp(sn).start=weekStart(t.value);save();render();toast('Start set to the first day of that week')}
  else{var s2=getSp(sn),w2=s2.weeks[sw]=s2.weeks[sw]||{};w2[g]=t.value;save();toast('Saved')}});
 document.addEventListener('focusout',function(e){if(e.target.id!=='ed')return;var t=S.tasks.find(function(x){return x.id===editId}),v=e.target.value.trim();
  if(t&&v)t.text=v;editId=null;save();var s=document.createElement('span');s.className='t';s.dataset.a='edit';s.dataset.id=t.id;s.style.cursor='text';s.textContent=t.text;e.target.replaceWith(s)});
