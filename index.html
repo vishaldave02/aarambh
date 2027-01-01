@@ -558,10 +558,10 @@ details.tuck.dash{border-top:1px dashed var(--line)}
 .ywm{position:absolute;right:-16px;top:-12px;width:150px;height:150px;color:var(--ai);opacity:.12;pointer-events:none}
 .yhn{display:block;position:relative;font:500 28px 'Cormorant Garamond',Georgia,serif;margin:0 0 6px}
 .ysc2{position:relative;font-size:12.5px;color:var(--mute);margin:0 0 12px}
-.ytxr{position:relative;display:flex;align-items:flex-start;gap:10px}
-.ytx{flex:1;min-width:0;margin:0;font-size:16.5px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.ytx{position:relative;margin:0;font-size:16.5px;line-height:1.65;white-space:pre-wrap;overflow-wrap:break-word;text-wrap:pretty;hyphens:manual}
 .ytx.e{color:var(--mute)}
-.ypen{flex:none;width:44px;height:44px;margin:-6px -8px 0 0;padding:0;border:0;border-radius:50%;background:var(--card);box-shadow:0 4px 12px -4px rgba(60,40,20,.3);display:grid;place-items:center;color:var(--ai)}
+.yact{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+.ypen{flex:none;width:44px;height:44px;margin:0;padding:0;border:0;border-radius:50%;background:var(--card);box-shadow:0 4px 12px -4px rgba(60,40,20,.3);display:grid;place-items:center;color:var(--ai)}
 .ypen svg{width:20px;height:20px}
 #yone textarea{width:100%;min-height:120px;position:relative}
 .yedr{display:flex;gap:8px;margin-top:8px;position:relative}
@@ -1099,8 +1099,8 @@ function yaCount(){return DOMAINS.filter(yTxt).length}
 function yoneBody(d){var y=yr(),a=y.areas[d]=y.areas[d]||{},gl=S.goals.filter(function(g){return g.domain===d}),gt=(a.goal||'').trim(),ed=yEd===d,h='';
  if(a.score)h+='<p class="ysc2">2026 score: '+a.score+' of 10</p>';
  if(ed){h+='<textarea id="yedt" data-y="area" data-d="'+esc(d)+'" data-k="goal" placeholder="What should be true by December 2027?" aria-label="'+esc(d)+' in 2027">'+esc(a.goal||'')+'</textarea><div class="yedr"><button type="button" data-a="ydone" data-d="'+esc(d)+'">Done</button></div>'}
- else{h+='<div class="ytxr"><p class="ytx'+(gt?'':' e')+'">'+(gt?esc(gt):'Nothing added yet')+'</p><button type="button" class="ypen" data-a="yedit" data-d="'+esc(d)+'" aria-label="Edit '+esc(d)+' for 2027"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg></button></div>'
-  +(gt&&!gl.some(function(g){return g.name===gt})?'<div class="row" style="margin-top:10px;position:relative"><button data-a="ytrack" data-d="'+esc(d)+'">Track as a goal</button></div>':'')}
+ else{var pen='<button type="button" class="ypen" data-a="yedit" data-d="'+esc(d)+'" aria-label="Edit '+esc(d)+' for 2027"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg></button>',trk=gt&&!gl.some(function(g){return g.name===gt});
+  h+='<p class="ytx'+(gt?'':' e')+'">'+(gt?esc(gt):'Nothing added yet')+'</p><div class="yact">'+(trk?'<button data-a="ytrack" data-d="'+esc(d)+'">Track as a goal</button>':'<span></span>')+pen+'</div>'}
  h+=gl.map(function(g){var p=goalProg(g),same=g.name===gt;return '<div class="ygl">'+(same?'':'<div class="ygn">'+esc(g.name)+'</div>')+'<div class="ygs">'+(same?'Tracked as a goal \u00b7 ':'')+(p.total?p.done+' of '+p.total+' tasks':'No tasks yet')+'</div>'+bar(pct(p.done,p.total))+'</div>'}).join('');
  return h}
 function yarHtml(y,A){var d=(yAr&&DOMAINS.indexOf(yAr)>=0)?yAr:DOMAINS[0];yAr=d;
